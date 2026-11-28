@@ -663,10 +663,10 @@
    "ligaId": 52808,
    "seasonId": 2026,
    "matchDay": 6,
-   "kickoffDate": "2026-11-21",
+   "kickoffDate": "2027-02-28",
    "kickoffTime": "16:00",
    "timeTbd": false,
-   "kickoffUtc": "2026-11-21T15:00:00.000Z",
+   "kickoffUtc": "2027-02-28T15:00:00.000Z",
    "home": {
     "id": 320622,
     "name": "TSV Ebermannstadt",
@@ -682,7 +682,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "cancelled",
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -692,9 +692,9 @@
    "seasonId": 2026,
    "matchDay": 7,
    "kickoffDate": "2026-11-28",
-   "kickoffTime": "14:30",
+   "kickoffTime": "16:45",
    "timeTbd": false,
-   "kickoffUtc": "2026-11-28T13:30:00.000Z",
+   "kickoffUtc": "2026-11-28T15:45:00.000Z",
    "home": {
     "id": 151029,
     "name": "BBC Bayreuth",
@@ -707,10 +707,10 @@
     "clubId": 943,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 75,
+   "guestScore": 50,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -735,10 +735,10 @@
     "clubId": 1283,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 32,
+   "guestScore": 75,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
