@@ -1,0 +1,858 @@
+{
+ "league": {
+  "ligaId": 54326,
+  "name": "Bayernliga U14 weiblich Hauptrunde",
+  "seasonId": 2026,
+  "seasonName": "2026/2027",
+  "ageGroup": "U14",
+  "gender": "weiblich",
+  "level": "Bayernliga",
+  "levelScope": "Verband",
+  "verbandId": 2,
+  "bezirk": null,
+  "competitionType": "regular",
+  "role": "core"
+ },
+ "matches": [
+  {
+   "matchId": 2995161,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-18",
+   "kickoffTime": "16:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-18T14:30:00.000Z",
+   "home": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": 66,
+   "guestScore": 69,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995162,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2026-11-18",
+   "kickoffTime": "17:15",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-18T16:15:00.000Z",
+   "home": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "homeScore": 70,
+   "guestScore": 82,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995163,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-11-15",
+   "kickoffTime": "13:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-15T12:30:00.000Z",
+   "home": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": 65,
+   "guestScore": 73,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995164,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-04",
+   "kickoffTime": "11:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-04T09:00:00.000Z",
+   "home": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": 52,
+   "guestScore": 58,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995165,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2026-10-17",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-17T08:00:00.000Z",
+   "home": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "homeScore": 67,
+   "guestScore": 54,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995166,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-11-15",
+   "kickoffTime": "16:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-15T15:00:00.000Z",
+   "home": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "homeScore": 53,
+   "guestScore": 55,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995167,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2026-12-13",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-12T23:00:00.000Z",
+   "home": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995168,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2026-12-13",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-12T23:00:00.000Z",
+   "home": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995169,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2026-12-13",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-12T23:00:00.000Z",
+   "home": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995170,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995171,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995172,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995173,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995174,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995175,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995176,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995177,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995178,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995179,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995180,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995181,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995182,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995183,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995184,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995185,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995186,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995187,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995188,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-03-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-20T23:00:00.000Z",
+   "home": {
+    "id": 183032,
+    "name": "DJK Don Bosco Bamberg",
+    "clubId": 389,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 232440,
+    "name": "TuS Fürstenfeldbruck",
+    "clubId": 1121,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995189,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-03-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-20T23:00:00.000Z",
+   "home": {
+    "id": 310406,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 219297,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995190,
+   "ligaId": 54326,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-03-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-20T23:00:00.000Z",
+   "home": {
+    "id": 256991,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310632,
+    "name": "TSV Schwaben Augsburg",
+    "clubId": 2977,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  }
+ ]
+}

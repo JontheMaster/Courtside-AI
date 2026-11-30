@@ -1,0 +1,858 @@
+{
+ "league": {
+  "ligaId": 53793,
+  "name": "Bezirksklasse u14m Nordgruppe (MI-BK14M-N) 2026/27",
+  "seasonId": 2026,
+  "seasonName": "2026/2027",
+  "ageGroup": "U14",
+  "gender": "männlich",
+  "level": "Bezirksklasse",
+  "levelScope": "Bezirk",
+  "verbandId": 2,
+  "bezirk": "Oberbayern",
+  "competitionType": "regular",
+  "role": "training"
+ },
+ "matches": [
+  {
+   "matchId": 2902074,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 1,
+   "kickoffDate": "2026-11-29",
+   "kickoffTime": "08:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-29T07:30:00.000Z",
+   "home": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": 63,
+   "guestScore": 67,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902077,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 1,
+   "kickoffDate": "2026-10-04",
+   "kickoffTime": "10:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-04T08:30:00.000Z",
+   "home": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": 69,
+   "guestScore": 29,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902078,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 1,
+   "kickoffDate": "2026-10-04",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-04T08:00:00.000Z",
+   "home": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "homeScore": 36,
+   "guestScore": 97,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902082,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-11",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-11T08:00:00.000Z",
+   "home": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "homeScore": 72,
+   "guestScore": 49,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902083,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-11",
+   "kickoffTime": "15:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-11T13:00:00.000Z",
+   "home": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "homeScore": 68,
+   "guestScore": 61,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902084,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2026-10-18",
+   "kickoffTime": "11:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-18T09:00:00.000Z",
+   "home": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "homeScore": 35,
+   "guestScore": 63,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902089,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2026-10-25",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-25T11:15:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "homeScore": 74,
+   "guestScore": 50,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902097,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2026-11-15",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-15T09:00:00.000Z",
+   "home": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": 60,
+   "guestScore": 54,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902098,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2026-11-14",
+   "kickoffTime": "12:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-14T11:30:00.000Z",
+   "home": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": 30,
+   "guestScore": 102,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902102,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-11-21",
+   "kickoffTime": "13:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-21T12:00:00.000Z",
+   "home": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "homeScore": 84,
+   "guestScore": 34,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902103,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-11-22",
+   "kickoffTime": "15:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-22T14:00:00.000Z",
+   "home": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "homeScore": 102,
+   "guestScore": 52,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902107,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2026-11-29",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-29T09:00:00.000Z",
+   "home": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "homeScore": 49,
+   "guestScore": 72,
+   "confirmed": false,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902109,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2026-12-06",
+   "kickoffTime": "11:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-12-06T10:00:00.000Z",
+   "home": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902114,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2026-12-13",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2026-12-13T11:15:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902118,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2026-12-13",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-12-13T09:00:00.000Z",
+   "home": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902119,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": "15:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-17T14:00:00.000Z",
+   "home": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902122,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-04-18",
+   "kickoffTime": "12:30",
+   "timeTbd": false,
+   "kickoffUtc": "2027-04-18T10:30:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902123,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-17T09:00:00.000Z",
+   "home": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902127,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-01-23",
+   "kickoffTime": "16:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-23T15:00:00.000Z",
+   "home": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902128,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-01-23",
+   "kickoffTime": "15:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-23T14:00:00.000Z",
+   "home": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902129,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-01-30",
+   "kickoffTime": "13:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-30T12:00:00.000Z",
+   "home": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902134,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-21T09:00:00.000Z",
+   "home": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902142,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-28T11:15:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902143,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": "15:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-28T14:00:00.000Z",
+   "home": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902147,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 15,
+   "kickoffDate": "2027-03-06",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-03-06T09:00:00.000Z",
+   "home": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902148,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 15,
+   "kickoffDate": "2027-03-07",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-03-07T09:00:00.000Z",
+   "home": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902152,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 16,
+   "kickoffDate": "2027-03-13",
+   "kickoffTime": "13:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-03-13T12:00:00.000Z",
+   "home": {
+    "id": 178023,
+    "name": "TV Markt Schwaben",
+    "clubId": 322,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166716,
+    "name": "SG Poing",
+    "clubId": 1936,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902154,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 17,
+   "kickoffDate": "2027-04-11",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2027-04-11T10:15:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902159,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 18,
+   "kickoffDate": "2027-04-17",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-04-17T08:00:00.000Z",
+   "home": {
+    "id": 168494,
+    "name": "FV Jahn München",
+    "clubId": 4482,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2902163,
+   "ligaId": 53793,
+   "seasonId": 2026,
+   "matchDay": 18,
+   "kickoffDate": "2027-04-17",
+   "kickoffTime": "16:30",
+   "timeTbd": false,
+   "kickoffUtc": "2027-04-17T14:30:00.000Z",
+   "home": {
+    "id": 176847,
+    "name": "TSV Schleißheim",
+    "clubId": 279,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313739,
+    "name": "MTV 1879 München 2",
+    "clubId": 606,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  }
+ ]
+}

@@ -1,0 +1,858 @@
+{
+ "league": {
+  "ligaId": 54324,
+  "name": "Bayernliga U14 männlich Hauptrunde",
+  "seasonId": 2026,
+  "seasonName": "2026/2027",
+  "ageGroup": "U14",
+  "gender": "männlich",
+  "level": "Bayernliga",
+  "levelScope": "Verband",
+  "verbandId": 2,
+  "bezirk": null,
+  "competitionType": "regular",
+  "role": "core"
+ },
+ "matches": [
+  {
+   "matchId": 2994443,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-10",
+   "kickoffTime": "13:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-10T11:30:00.000Z",
+   "home": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": 95,
+   "guestScore": 96,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994444,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2026-10-18",
+   "kickoffTime": "14:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-18T12:30:00.000Z",
+   "home": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "homeScore": 99,
+   "guestScore": 90,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994445,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-11-20",
+   "kickoffTime": "17:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-20T16:30:00.000Z",
+   "home": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "homeScore": 106,
+   "guestScore": 98,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994446,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-11",
+   "kickoffTime": "15:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-11T13:30:00.000Z",
+   "home": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": 61,
+   "guestScore": 75,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994447,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2026-10-16",
+   "kickoffTime": "18:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-16T16:30:00.000Z",
+   "home": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "homeScore": 88,
+   "guestScore": 56,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994448,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2026-10-27",
+   "kickoffTime": "19:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-27T18:00:00.000Z",
+   "home": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "homeScore": 40,
+   "guestScore": 67,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994823,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994825,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994827,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994829,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994831,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994833,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994835,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994837,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994839,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994841,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994843,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994845,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994847,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-02-06",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-05T23:00:00.000Z",
+   "home": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994849,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-02-06",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-05T23:00:00.000Z",
+   "home": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994851,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-02-06",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-05T23:00:00.000Z",
+   "home": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994853,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994855,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994857,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994859,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994861,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994863,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994865,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 156618,
+    "name": "Post SV Nürnberg",
+    "clubId": 1476,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156623,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994867,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 162303,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 290989,
+    "name": "VR-Bank Würzburg Baskets Akademie",
+    "clubId": 4135,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2994868,
+   "ligaId": 54324,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 315385,
+    "name": "Nürnberg Falcons e.V.",
+    "clubId": 4938,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 156626,
+    "name": "TS Jahn München",
+    "clubId": 961,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  }
+ ]
+}

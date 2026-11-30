@@ -89,13 +89,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
-   "homeScore": 20,
-   "guestScore": 0,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -195,7 +195,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 166760,
@@ -203,11 +203,11 @@
     "clubId": 4237,
     "forfeit": false
    },
-   "homeScore": 25,
-   "guestScore": 124,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -425,13 +425,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
-   "homeScore": 83,
-   "guestScore": 50,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -475,7 +475,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 165714,
@@ -483,11 +483,11 @@
     "clubId": 924,
     "forfeit": false
    },
-   "homeScore": 25,
-   "guestScore": 97,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -649,13 +649,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
-   "homeScore": 89,
-   "guestScore": 50,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -755,7 +755,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 320307,
@@ -763,11 +763,11 @@
     "clubId": 3150,
     "forfeit": false
    },
-   "homeScore": 49,
-   "guestScore": 166,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -895,7 +895,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 162966,
@@ -903,11 +903,11 @@
     "clubId": 607,
     "forfeit": false
    },
-   "homeScore": 31,
-   "guestScore": 109,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": false,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -1125,13 +1125,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -1175,7 +1175,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 163016,
@@ -1186,8 +1186,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -1343,7 +1343,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 166682,
@@ -1354,8 +1354,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -1461,13 +1461,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -1679,7 +1679,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 166677,
@@ -1690,8 +1690,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -1741,13 +1741,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -1903,7 +1903,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 163006,
@@ -1914,8 +1914,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -2021,13 +2021,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -2161,13 +2161,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -2379,7 +2379,7 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 322901,
@@ -2390,8 +2390,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -2441,13 +2441,13 @@
     "id": 310476,
     "name": "AK Tigers München",
     "clubId": 4526,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
