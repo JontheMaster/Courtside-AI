@@ -1,0 +1,578 @@
+{
+ "league": {
+  "ligaId": 54356,
+  "name": "Landesliga U18 männlich Nord B",
+  "seasonId": 2026,
+  "seasonName": "2026/2027",
+  "ageGroup": "U18",
+  "gender": "männlich",
+  "level": "Landesliga",
+  "levelScope": "Verband",
+  "verbandId": 2,
+  "bezirk": null,
+  "competitionType": "regular",
+  "role": "training"
+ },
+ "matches": [
+  {
+   "matchId": 2995221,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2026-11-28",
+   "kickoffTime": "10:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-28T09:00:00.000Z",
+   "home": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "cancelled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995225,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-10-03",
+   "kickoffTime": "11:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-03T09:00:00.000Z",
+   "home": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "homeScore": 73,
+   "guestScore": 86,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995226,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2026-11-08",
+   "kickoffTime": "15:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-08T14:00:00.000Z",
+   "home": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": 43,
+   "guestScore": 72,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995227,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2026-11-29",
+   "kickoffTime": "14:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-29T13:00:00.000Z",
+   "home": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": 95,
+   "guestScore": 80,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995228,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995229,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995230,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995231,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995232,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995233,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995234,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995235,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995236,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995237,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995238,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995239,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995240,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-03-07",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-06T23:00:00.000Z",
+   "home": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995241,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-03-07",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-06T23:00:00.000Z",
+   "home": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163630,
+    "name": "TG 48 Würzburg",
+    "clubId": 906,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995242,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 316488,
+    "name": "Aschaffenburg Baskets",
+    "clubId": 4898,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 320846,
+    "name": "Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995243,
+   "ligaId": 54356,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 313105,
+    "name": "Frankonia Baskets Nürnberg",
+    "clubId": 4534,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 163677,
+    "name": "TG Veitshöchheim",
+    "clubId": 1543,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  }
+ ]
+}

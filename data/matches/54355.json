@@ -1,0 +1,858 @@
+{
+ "league": {
+  "ligaId": 54355,
+  "name": "Landesliga U18 männlich Nord A",
+  "seasonId": 2026,
+  "seasonName": "2026/2027",
+  "ageGroup": "U18",
+  "gender": "männlich",
+  "level": "Landesliga",
+  "levelScope": "Verband",
+  "verbandId": 2,
+  "bezirk": null,
+  "competitionType": "regular",
+  "role": "training"
+ },
+ "matches": [
+  {
+   "matchId": 2995191,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2026-10-03",
+   "kickoffTime": "12:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-03T10:00:00.000Z",
+   "home": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "homeScore": 0,
+   "guestScore": 20,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995192,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2026-11-21",
+   "kickoffTime": "17:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-21T16:30:00.000Z",
+   "home": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "homeScore": 75,
+   "guestScore": 85,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995193,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2026-11-28",
+   "kickoffTime": "17:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-28T16:00:00.000Z",
+   "home": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "homeScore": 76,
+   "guestScore": 75,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995194,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2026-11-15",
+   "kickoffTime": "17:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-15T16:00:00.000Z",
+   "home": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "homeScore": 72,
+   "guestScore": 68,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995195,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2026-10-24",
+   "kickoffTime": "12:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-10-24T10:30:00.000Z",
+   "home": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": true,
+   "status": "cancelled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995196,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2026-11-28",
+   "kickoffTime": "13:30",
+   "timeTbd": false,
+   "kickoffUtc": "2026-11-28T12:30:00.000Z",
+   "home": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "homeScore": 91,
+   "guestScore": 78,
+   "confirmed": true,
+   "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995197,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": "12:00",
+   "timeTbd": false,
+   "kickoffUtc": "2026-12-20T11:00:00.000Z",
+   "home": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995198,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995199,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2026-12-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-19T23:00:00.000Z",
+   "home": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995200,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995201,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995202,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 9,
+   "kickoffDate": "2027-01-17",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-16T23:00:00.000Z",
+   "home": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995203,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995204,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995205,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-01-24",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-23T23:00:00.000Z",
+   "home": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995206,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995207,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-01-31",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-30T23:00:00.000Z",
+   "home": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995208,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 11,
+   "kickoffDate": "2027-01-30",
+   "kickoffTime": "12:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-30T11:00:00.000Z",
+   "home": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995209,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995210,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995211,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 12,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-20T23:00:00.000Z",
+   "home": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995212,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995213,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995214,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 13,
+   "kickoffDate": "2027-02-28",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-27T23:00:00.000Z",
+   "home": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995215,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-03-07",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-06T23:00:00.000Z",
+   "home": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995216,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-03-06",
+   "kickoffTime": "13:30",
+   "timeTbd": false,
+   "kickoffUtc": "2027-03-06T12:30:00.000Z",
+   "home": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995217,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 14,
+   "kickoffDate": "2027-03-07",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-06T23:00:00.000Z",
+   "home": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995218,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 15,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 166596,
+    "name": "Nürnberger Basketball Club",
+    "clubId": 1950,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143089,
+    "name": "Regnitztal Baskets",
+    "clubId": 3585,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995219,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 15,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": "12:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-03-14T11:00:00.000Z",
+   "home": {
+    "id": 143083,
+    "name": "CYBEX Talents BBC Bayreuth",
+    "clubId": 1660,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 266883,
+    "name": "ESV Flügelrad Baskets Nürnberg",
+    "clubId": 1727,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995220,
+   "ligaId": 54355,
+   "seasonId": 2026,
+   "matchDay": 15,
+   "kickoffDate": "2027-03-14",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-13T23:00:00.000Z",
+   "home": {
+    "id": 166619,
+    "name": "CVJM Erlangen",
+    "clubId": 642,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 143084,
+    "name": "TSV Breitengüßbach",
+    "clubId": 1222,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  }
+ ]
+}
