@@ -877,7 +877,7 @@
    },
    "homeScore": 87,
    "guestScore": 81,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -905,7 +905,7 @@
    },
    "homeScore": 71,
    "guestScore": 72,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -933,7 +933,7 @@
    },
    "homeScore": 90,
    "guestScore": 55,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -961,7 +961,7 @@
    },
    "homeScore": 73,
    "guestScore": 68,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -989,7 +989,7 @@
    },
    "homeScore": 92,
    "guestScore": 76,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1336,9 +1336,9 @@
    "seasonId": 2026,
    "matchDay": 10,
    "kickoffDate": "2027-01-16",
-   "kickoffTime": "16:30",
+   "kickoffTime": "14:15",
    "timeTbd": false,
-   "kickoffUtc": "2027-01-16T15:30:00.000Z",
+   "kickoffUtc": "2027-01-16T13:15:00.000Z",
    "home": {
     "id": 162952,
     "name": "Dachau Spurs",

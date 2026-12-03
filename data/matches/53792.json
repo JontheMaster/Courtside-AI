@@ -877,7 +877,7 @@
    },
    "homeScore": 83,
    "guestScore": 55,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -933,7 +933,7 @@
    },
    "homeScore": 60,
    "guestScore": 65,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -959,9 +959,9 @@
     "clubId": 619,
     "forfeit": false
    },
-   "homeScore": 76,
-   "guestScore": 42,
-   "confirmed": false,
+   "homeScore": 0,
+   "guestScore": 20,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -989,7 +989,7 @@
    },
    "homeScore": 90,
    "guestScore": 68,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1027,10 +1027,10 @@
    "ligaId": 53792,
    "seasonId": 2026,
    "matchDay": 8,
-   "kickoffDate": "2026-12-05",
-   "kickoffTime": "09:30",
+   "kickoffDate": "2026-12-06",
+   "kickoffTime": "12:30",
    "timeTbd": false,
-   "kickoffUtc": "2026-12-05T08:30:00.000Z",
+   "kickoffUtc": "2026-12-06T11:30:00.000Z",
    "home": {
     "id": 166760,
     "name": "TSV Trudering",

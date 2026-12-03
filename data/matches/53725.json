@@ -1269,7 +1269,7 @@
    },
    "homeScore": 76,
    "guestScore": 83,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1297,7 +1297,7 @@
    },
    "homeScore": 95,
    "guestScore": 61,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1325,7 +1325,7 @@
    },
    "homeScore": 93,
    "guestScore": 57,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1353,7 +1353,7 @@
    },
    "homeScore": 106,
    "guestScore": 93,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1447,10 +1447,10 @@
    "ligaId": 53725,
    "seasonId": 2026,
    "matchDay": 9,
-   "kickoffDate": "2026-12-06",
+   "kickoffDate": "2027-05-02",
    "kickoffTime": "17:00",
    "timeTbd": false,
-   "kickoffUtc": "2026-12-06T16:00:00.000Z",
+   "kickoffUtc": "2027-05-02T15:00:00.000Z",
    "home": {
     "id": 154127,
     "name": "TSV Grünwald",

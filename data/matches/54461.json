@@ -216,9 +216,9 @@
    "seasonId": 2026,
    "matchDay": 2,
    "kickoffDate": "2027-01-09",
-   "kickoffTime": "15:00",
+   "kickoffTime": "10:00",
    "timeTbd": false,
-   "kickoffUtc": "2027-01-09T14:00:00.000Z",
+   "kickoffUtc": "2027-01-09T09:00:00.000Z",
    "home": {
     "id": 180580,
     "name": "TV 1847 Augsburg 2",
@@ -765,7 +765,7 @@
    },
    "homeScore": 98,
    "guestScore": 51,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"

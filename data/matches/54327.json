@@ -18,7 +18,7 @@
    "matchId": 2995256,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 2,
+   "matchDay": 1,
    "kickoffDate": "2026-09-20",
    "kickoffTime": "14:00",
    "timeTbd": false,
@@ -37,7 +37,7 @@
    },
    "homeScore": 54,
    "guestScore": 82,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -46,7 +46,7 @@
    "matchId": 2995257,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 4,
+   "matchDay": 1,
    "kickoffDate": "2026-10-17",
    "kickoffTime": "12:00",
    "timeTbd": false,
@@ -65,7 +65,7 @@
    },
    "homeScore": 73,
    "guestScore": 70,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -74,7 +74,7 @@
    "matchId": 2995258,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 5,
+   "matchDay": 1,
    "kickoffDate": "2026-10-25",
    "kickoffTime": "12:00",
    "timeTbd": false,
@@ -93,7 +93,7 @@
    },
    "homeScore": 75,
    "guestScore": 60,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -102,7 +102,7 @@
    "matchId": 2995259,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 2,
+   "matchDay": 1,
    "kickoffDate": "2026-10-04",
    "kickoffTime": "14:30",
    "timeTbd": false,
@@ -121,7 +121,7 @@
    },
    "homeScore": 54,
    "guestScore": 51,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -130,7 +130,7 @@
    "matchId": 2995260,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 2,
+   "matchDay": 1,
    "kickoffDate": "2026-10-03",
    "kickoffTime": "12:15",
    "timeTbd": false,
@@ -149,7 +149,7 @@
    },
    "homeScore": 56,
    "guestScore": 31,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -158,7 +158,7 @@
    "matchId": 2995261,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 4,
+   "matchDay": 1,
    "kickoffDate": "2026-10-18",
    "kickoffTime": "12:00",
    "timeTbd": false,
@@ -177,7 +177,7 @@
    },
    "homeScore": 59,
    "guestScore": 49,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -186,7 +186,7 @@
    "matchId": 2995262,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 5,
+   "matchDay": 1,
    "kickoffDate": "2026-10-24",
    "kickoffTime": "12:15",
    "timeTbd": false,
@@ -205,7 +205,7 @@
    },
    "homeScore": 57,
    "guestScore": 33,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -214,7 +214,7 @@
    "matchId": 2995263,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 6,
+   "matchDay": 1,
    "kickoffDate": "2026-11-14",
    "kickoffTime": "12:15",
    "timeTbd": false,
@@ -233,7 +233,7 @@
    },
    "homeScore": 49,
    "guestScore": 69,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -242,7 +242,7 @@
    "matchId": 2995264,
    "ligaId": 54327,
    "seasonId": 2026,
-   "matchDay": 7,
+   "matchDay": 1,
    "kickoffDate": "2026-11-28",
    "kickoffTime": "12:30",
    "timeTbd": false,
@@ -263,6 +263,594 @@
    "guestScore": null,
    "confirmed": false,
    "status": "cancelled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995654,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-12-19",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-18T23:00:00.000Z",
+   "home": {
+    "id": 196636,
+    "name": "TV Schwabach",
+    "clubId": 581,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310517,
+    "name": "BC Hellenen München",
+    "clubId": 104,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995655,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-12-19",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-18T23:00:00.000Z",
+   "home": {
+    "id": 310400,
+    "name": "Freak City Bamberg",
+    "clubId": 1932,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 199567,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995657,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 2,
+   "kickoffDate": "2026-12-19",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2026-12-18T23:00:00.000Z",
+   "home": {
+    "id": 321931,
+    "name": "MissPompadour Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310485,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995659,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2027-01-16",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-15T23:00:00.000Z",
+   "home": {
+    "id": 310400,
+    "name": "Freak City Bamberg",
+    "clubId": 1932,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310485,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995660,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2027-01-16",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-16T11:15:00.000Z",
+   "home": {
+    "id": 310517,
+    "name": "BC Hellenen München",
+    "clubId": 104,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 321931,
+    "name": "MissPompadour Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995661,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 3,
+   "kickoffDate": "2027-01-16",
+   "kickoffTime": "14:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-16T13:00:00.000Z",
+   "home": {
+    "id": 196636,
+    "name": "TV Schwabach",
+    "clubId": 581,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 165537,
+    "name": "Oberland United",
+    "clubId": 1166,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995662,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2027-01-23",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-22T23:00:00.000Z",
+   "home": {
+    "id": 165537,
+    "name": "Oberland United",
+    "clubId": 1166,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310517,
+    "name": "BC Hellenen München",
+    "clubId": 104,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995663,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2027-01-23",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-22T23:00:00.000Z",
+   "home": {
+    "id": 199567,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 196636,
+    "name": "TV Schwabach",
+    "clubId": 581,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995664,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 4,
+   "kickoffDate": "2027-01-23",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-01-22T23:00:00.000Z",
+   "home": {
+    "id": 310400,
+    "name": "Freak City Bamberg",
+    "clubId": 1932,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 321931,
+    "name": "MissPompadour Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995667,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2027-02-21",
+   "kickoffTime": "12:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-21T11:00:00.000Z",
+   "home": {
+    "id": 310517,
+    "name": "BC Hellenen München",
+    "clubId": 104,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310400,
+    "name": "Freak City Bamberg",
+    "clubId": 1932,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995668,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2027-02-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-19T23:00:00.000Z",
+   "home": {
+    "id": 199567,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 165537,
+    "name": "Oberland United",
+    "clubId": 1166,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995669,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 5,
+   "kickoffDate": "2027-02-20",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-19T23:00:00.000Z",
+   "home": {
+    "id": 310485,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 196636,
+    "name": "TV Schwabach",
+    "clubId": 581,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995670,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2027-02-27",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-26T23:00:00.000Z",
+   "home": {
+    "id": 199567,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310517,
+    "name": "BC Hellenen München",
+    "clubId": 104,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995672,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2027-02-27",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-26T23:00:00.000Z",
+   "home": {
+    "id": 321931,
+    "name": "MissPompadour Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 196636,
+    "name": "TV Schwabach",
+    "clubId": 581,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995673,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 6,
+   "kickoffDate": "2027-02-27",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-02-26T23:00:00.000Z",
+   "home": {
+    "id": 165537,
+    "name": "Oberland United",
+    "clubId": 1166,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310485,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995675,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-03-13",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-12T23:00:00.000Z",
+   "home": {
+    "id": 199567,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310485,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995676,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-03-13",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-12T23:00:00.000Z",
+   "home": {
+    "id": 321931,
+    "name": "MissPompadour Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 165537,
+    "name": "Oberland United",
+    "clubId": 1166,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995677,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 7,
+   "kickoffDate": "2027-03-13",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-03-12T23:00:00.000Z",
+   "home": {
+    "id": 310400,
+    "name": "Freak City Bamberg",
+    "clubId": 1932,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 196636,
+    "name": "TV Schwabach",
+    "clubId": 581,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995679,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-04-10",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-04-09T22:00:00.000Z",
+   "home": {
+    "id": 165537,
+    "name": "Oberland United",
+    "clubId": 1166,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310400,
+    "name": "Freak City Bamberg",
+    "clubId": 1932,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995680,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-04-10",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-04-09T22:00:00.000Z",
+   "home": {
+    "id": 199567,
+    "name": "FC Bayern München",
+    "clubId": 619,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 321931,
+    "name": "MissPompadour Oberpfalz Hunters",
+    "clubId": 4913,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2995681,
+   "ligaId": 54327,
+   "seasonId": 2026,
+   "matchDay": 8,
+   "kickoffDate": "2027-04-10",
+   "kickoffTime": null,
+   "timeTbd": true,
+   "kickoffUtc": "2027-04-09T22:00:00.000Z",
+   "home": {
+    "id": 310485,
+    "name": "TSV München Ost",
+    "clubId": 1260,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 310517,
+    "name": "BC Hellenen München",
+    "clubId": 104,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   }
