@@ -1018,7 +1018,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1616,9 +1616,9 @@
    "seasonId": 2026,
    "matchDay": 12,
    "kickoffDate": "2027-01-30",
-   "kickoffTime": "10:00",
+   "kickoffTime": "12:30",
    "timeTbd": false,
-   "kickoffUtc": "2027-01-30T09:00:00.000Z",
+   "kickoffUtc": "2027-01-30T11:30:00.000Z",
    "home": {
     "id": 317328,
     "name": "TSV Gräfelfing e.V. 2",

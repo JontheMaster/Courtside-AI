@@ -1,5 +1,5 @@
 {
- "createdAt": "2026-12-03T11:32:14.599Z",
+ "createdAt": "2026-12-04T07:53:48.410Z",
  "activeLive": true,
  "reason": "Schlägt die Baseline im Backtest auf 2292 Spielen (Brier 0,188 vs. 0,203).",
  "sameGames": {
@@ -13,7 +13,7 @@
    ],
    "brier": 0.2029,
    "logLoss": 0.5896,
-   "mae": 23.35,
+   "mae": 23.34,
    "homeWinAccuracy": 0.755,
    "awayWinAccuracy": 0.5864,
    "homeWins": 1245,
@@ -29,7 +29,7 @@
    ],
    "brier": 0.1973,
    "logLoss": 0.5771,
-   "mae": 22.24,
+   "mae": 22.22,
    "homeWinAccuracy": 0.7831,
    "awayWinAccuracy": 0.5769,
    "homeWins": 1245,
@@ -45,7 +45,7 @@
    ],
    "brier": 0.1838,
    "logLoss": 0.5418,
-   "mae": 21.72,
+   "mae": 21.71,
    "homeWinAccuracy": 0.8088,
    "awayWinAccuracy": 0.6065,
    "homeWins": 1245,
@@ -61,7 +61,7 @@
    ],
    "brier": 0.1875,
    "logLoss": 0.551,
-   "mae": 21.58,
+   "mae": 21.57,
    "homeWinAccuracy": 0.7414,
    "awayWinAccuracy": 0.6495,
    "homeWins": 1245,
@@ -115,7 +115,7 @@
   {
    "key": "offDefDiff",
    "label": "Angriff vs. Verteidigung",
-   "share": 0.0173
+   "share": 0.0172
   },
   {
    "key": "commonDiff",

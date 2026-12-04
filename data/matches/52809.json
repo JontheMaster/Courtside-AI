@@ -19,10 +19,10 @@
    "ligaId": 52809,
    "seasonId": 2026,
    "matchDay": 1,
-   "kickoffDate": "2026-10-02",
-   "kickoffTime": null,
-   "timeTbd": true,
-   "kickoffUtc": "2026-10-01T22:00:00.000Z",
+   "kickoffDate": "2027-01-11",
+   "kickoffTime": "18:30",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-11T17:30:00.000Z",
    "home": {
     "id": 143043,
     "name": "DJK Don Bosco Bamberg 2",
@@ -38,7 +38,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "cancelled",
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -541,7 +541,7 @@
    },
    "homeScore": 78,
    "guestScore": 54,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -597,7 +597,7 @@
    },
    "homeScore": 58,
    "guestScore": 92,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -626,7 +626,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
