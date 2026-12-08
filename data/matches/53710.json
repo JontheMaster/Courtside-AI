@@ -877,7 +877,7 @@
    },
    "homeScore": 47,
    "guestScore": 59,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -905,7 +905,7 @@
    },
    "homeScore": 67,
    "guestScore": 53,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -933,7 +933,7 @@
    },
    "homeScore": 63,
    "guestScore": 51,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -961,7 +961,7 @@
    },
    "homeScore": 50,
    "guestScore": 61,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -989,7 +989,7 @@
    },
    "homeScore": 73,
    "guestScore": 64,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1252,9 +1252,9 @@
    "seasonId": 2026,
    "matchDay": 9,
    "kickoffDate": "2026-12-20",
-   "kickoffTime": "15:00",
+   "kickoffTime": "12:00",
    "timeTbd": false,
-   "kickoffUtc": "2026-12-20T14:00:00.000Z",
+   "kickoffUtc": "2026-12-20T11:00:00.000Z",
    "home": {
     "id": 183943,
     "name": "DJK Neustadt a. d. Waldnaab 2",
