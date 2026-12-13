@@ -1,171 +1,186 @@
 {
- "createdAt": "2026-12-12T07:42:37.656Z",
+ "createdAt": "2026-12-13T00:04:04.841Z",
  "activeLive": true,
- "reason": "Schlägt die Baseline im Backtest auf 2641 Spielen (Brier 0,183 vs. 0,201).",
+ "reason": "Schlägt die Baseline im Backtest auf 2803 Spielen (Brier 0,182 vs. 0,199).",
  "sameGames": {
   "baseline": {
-   "n": 2641,
+   "n": 2803,
    "reliable": true,
-   "accuracy": 0.6823,
+   "accuracy": 0.6861,
    "accuracyCI": [
-    0.664,
-    0.7
+    0.669,
+    0.703
    ],
-   "brier": 0.2007,
-   "logLoss": 0.5846,
-   "mae": 23.07,
-   "homeWinAccuracy": 0.7524,
-   "awayWinAccuracy": 0.598,
-   "homeWins": 1442,
-   "awayWins": 1199
+   "brier": 0.1991,
+   "logLoss": 0.5809,
+   "mae": 22.9,
+   "homeWinAccuracy": 0.7556,
+   "awayWinAccuracy": 0.603,
+   "homeWins": 1526,
+   "awayWins": 1277
   },
   "elo": {
-   "n": 2641,
+   "n": 2803,
    "reliable": true,
-   "accuracy": 0.6971,
+   "accuracy": 0.6996,
    "accuracyCI": [
-    0.679,
-    0.714
+    0.682,
+    0.716
    ],
-   "brier": 0.1942,
-   "logLoss": 0.5699,
-   "mae": 21.95,
-   "homeWinAccuracy": 0.7816,
-   "awayWinAccuracy": 0.5955,
-   "homeWins": 1442,
-   "awayWins": 1199
+   "brier": 0.1932,
+   "logLoss": 0.5674,
+   "mae": 21.73,
+   "homeWinAccuracy": 0.7818,
+   "awayWinAccuracy": 0.6014,
+   "homeWins": 1526,
+   "awayWins": 1277
   },
   "rating": {
-   "n": 2641,
+   "n": 2803,
    "reliable": true,
-   "accuracy": 0.724,
+   "accuracy": 0.7257,
    "accuracyCI": [
-    0.707,
-    0.741
+    0.709,
+    0.742
    ],
-   "brier": 0.1806,
-   "logLoss": 0.5355,
-   "mae": 21.36,
-   "homeWinAccuracy": 0.8128,
-   "awayWinAccuracy": 0.6172,
-   "homeWins": 1442,
-   "awayWins": 1199
+   "brier": 0.1792,
+   "logLoss": 0.5321,
+   "mae": 21.16,
+   "homeWinAccuracy": 0.8126,
+   "awayWinAccuracy": 0.6218,
+   "homeWins": 1526,
+   "awayWins": 1277
   },
   "ml": {
-   "n": 2641,
+   "n": 2803,
    "reliable": true,
-   "accuracy": 0.7115,
+   "accuracy": 0.7153,
    "accuracyCI": [
-    0.694,
-    0.728
+    0.698,
+    0.732
    ],
-   "brier": 0.1833,
-   "logLoss": 0.5421,
-   "mae": 21.14,
-   "homeWinAccuracy": 0.7573,
-   "awayWinAccuracy": 0.6564,
-   "homeWins": 1442,
-   "awayWins": 1199
+   "brier": 0.1817,
+   "logLoss": 0.5386,
+   "mae": 20.93,
+   "homeWinAccuracy": 0.7608,
+   "awayWinAccuracy": 0.6609,
+   "homeWins": 1526,
+   "awayWins": 1277
   }
  },
  "vsBaseline": {
-  "n": 2641,
-  "diff": -0.0174,
+  "n": 2803,
+  "diff": -0.0175,
   "ci": [
-   -0.0229,
-   -0.0123
+   -0.0218,
+   -0.0124
   ]
  },
  "importance": [
   {
    "key": "avgMarginDiff",
    "label": "Unterschied Korbdifferenz",
-   "share": 0.4029
+   "share": 0.4387
   },
   {
    "key": "ratingMargin",
    "label": "Ratingmodell: erwartete Differenz",
-   "share": 0.2378
-  },
-  {
-   "key": "eloLogit",
-   "label": "Elo-Siegchance",
-   "share": 0.1025
+   "share": 0.1588
   },
   {
    "key": "last5MarginDiff",
    "label": "Form (Differenz letzte 5)",
-   "share": 0.0889
+   "share": 0.1123
   },
   {
    "key": "ratingLogit",
    "label": "Ratingmodell: Siegchance",
-   "share": 0.059
-  },
-  {
-   "key": "commonDiff",
-   "label": "Gemeinsame Gegner",
-   "share": 0.022
-  },
-  {
-   "key": "baseLogit",
-   "label": "Baseline-Siegchance",
-   "share": 0.0162
-  },
-  {
-   "key": "offDefDiff",
-   "label": "Angriff vs. Verteidigung",
-   "share": 0.0162
-  },
-  {
-   "key": "sosDiff",
-   "label": "Gegnerstärke",
-   "share": 0.0154
-  },
-  {
-   "key": "leagueHomeLogit",
-   "label": "Heimsiegquote der Liga",
-   "share": 0.0069
-  },
-  {
-   "key": "historySize",
-   "label": "Spiele in der Liga",
-   "share": 0.0068
-  },
-  {
-   "key": "maxGames",
-   "label": "Spiele (erfahreneres Team)",
-   "share": 0.0058
+   "share": 0.0845
   },
   {
    "key": "eloDiff",
    "label": "Elo-Abstand",
-   "share": 0.0054
+   "share": 0.0722
+  },
+  {
+   "key": "eloLogit",
+   "label": "Elo-Siegchance",
+   "share": 0.03
+  },
+  {
+   "key": "commonDiff",
+   "label": "Gemeinsame Gegner",
+   "share": 0.0264
+  },
+  {
+   "key": "offDefDiff",
+   "label": "Angriff vs. Verteidigung",
+   "share": 0.0169
+  },
+  {
+   "key": "sosDiff",
+   "label": "Gegnerstärke",
+   "share": 0.0165
+  },
+  {
+   "key": "baseLogit",
+   "label": "Baseline-Siegchance",
+   "share": 0.0091
+  },
+  {
+   "key": "historySize",
+   "label": "Spiele in der Liga",
+   "share": 0.0074
+  },
+  {
+   "key": "leagueHomeLogit",
+   "label": "Heimsiegquote der Liga",
+   "share": 0.0051
   },
   {
    "key": "leagueAvgPoints",
    "label": "Punkteschnitt der Liga",
-   "share": 0.0053
+   "share": 0.0046
   },
   {
-   "key": "winPctDiff",
-   "label": "Unterschied Siegquote",
-   "share": 0.0027
+   "key": "maxGames",
+   "label": "Spiele (erfahreneres Team)",
+   "share": 0.0045
   },
   {
-   "key": "age_U14",
-   "label": "Altersklasse U14",
+   "key": "streakDiff",
+   "label": "Serie",
+   "share": 0.0028
+  },
+  {
+   "key": "minGames",
+   "label": "Spiele (weniger erfahrenes Team)",
    "share": 0.0026
+  },
+  {
+   "key": "ratingSigma",
+   "label": "Streuung der Liga",
+   "share": 0.0016
+  },
+  {
+   "key": "commonCount",
+   "label": "Anzahl gemeinsamer Gegner",
+   "share": 0.0016
   },
   {
    "key": "form5Diff",
    "label": "Form (Siege letzte 5)",
-   "share": 0.001
+   "share": 0.0015
   },
   {
-   "key": "age_U16",
-   "label": "Altersklasse U16",
-   "share": 0.0006
+   "key": "age_U14",
+   "label": "Altersklasse U14",
+   "share": 0.0014
+  },
+  {
+   "key": "winPctDiff",
+   "label": "Unterschied Siegquote",
+   "share": 0.0011
   },
   {
    "key": "age_Senioren",
@@ -173,24 +188,9 @@
    "share": 0.0006
   },
   {
-   "key": "commonCount",
-   "label": "Anzahl gemeinsamer Gegner",
-   "share": 0.0005
-  },
-  {
-   "key": "ratingSigma",
-   "label": "Streuung der Liga",
-   "share": 0.0003
-  },
-  {
-   "key": "streakDiff",
-   "label": "Serie",
-   "share": 0.0003
-  },
-  {
-   "key": "minGames",
-   "label": "Spiele (weniger erfahrenes Team)",
-   "share": 0.0002
+   "key": "age_U18",
+   "label": "Altersklasse U18",
+   "share": 0.0001
   }
  ]
 }

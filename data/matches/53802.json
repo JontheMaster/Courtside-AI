@@ -849,7 +849,7 @@
    },
    "homeScore": 25,
    "guestScore": 88,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -905,7 +905,7 @@
    },
    "homeScore": 83,
    "guestScore": 33,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -933,7 +933,7 @@
    },
    "homeScore": 113,
    "guestScore": 33,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -961,7 +961,7 @@
    },
    "homeScore": 49,
    "guestScore": 105,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1183,10 +1183,10 @@
     "clubId": 366,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 50,
+   "guestScore": 47,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
