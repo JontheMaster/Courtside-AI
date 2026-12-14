@@ -234,7 +234,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -551,10 +551,10 @@
    "ligaId": 54324,
    "seasonId": 2026,
    "matchDay": 10,
-   "kickoffDate": "2027-02-06",
+   "kickoffDate": "2027-01-10",
    "kickoffTime": "13:00",
    "timeTbd": false,
-   "kickoffUtc": "2027-02-06T12:00:00.000Z",
+   "kickoffUtc": "2027-01-10T12:00:00.000Z",
    "home": {
     "id": 156623,
     "name": "FC Bayern München",
