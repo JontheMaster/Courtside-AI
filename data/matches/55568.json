@@ -623,10 +623,10 @@
     "clubId": 669,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 67,
+   "guestScore": 50,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1213,7 +1213,7 @@
    },
    "homeScore": 71,
    "guestScore": 72,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1267,10 +1267,10 @@
     "clubId": 906,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
-   "confirmed": false,
-   "status": "scheduled",
+   "homeScore": 71,
+   "guestScore": 65,
+   "confirmed": true,
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1504,9 +1504,9 @@
    "seasonId": 2026,
    "matchDay": 11,
    "kickoffDate": "2027-01-17",
-   "kickoffTime": "17:15",
+   "kickoffTime": "15:15",
    "timeTbd": false,
-   "kickoffUtc": "2027-01-17T16:15:00.000Z",
+   "kickoffUtc": "2027-01-17T14:15:00.000Z",
    "home": {
     "id": 157370,
     "name": "TG 48 Würzburg 3",

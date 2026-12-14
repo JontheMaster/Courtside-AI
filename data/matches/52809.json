@@ -327,10 +327,10 @@
    "ligaId": 52809,
    "seasonId": 2026,
    "matchDay": 4,
-   "kickoffDate": "2026-10-23",
-   "kickoffTime": null,
-   "timeTbd": true,
-   "kickoffUtc": "2026-10-22T22:00:00.000Z",
+   "kickoffDate": "2027-03-07",
+   "kickoffTime": "16:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-03-07T15:00:00.000Z",
    "home": {
     "id": 143048,
     "name": "Regnitztal Baskets",
@@ -346,7 +346,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "cancelled",
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -653,7 +653,7 @@
    },
    "homeScore": 56,
    "guestScore": 34,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -710,7 +710,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "missing_result",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -735,10 +735,10 @@
     "clubId": 404,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 50,
+   "guestScore": 47,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
