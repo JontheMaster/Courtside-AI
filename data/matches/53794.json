@@ -1021,6 +1021,118 @@
    "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
+  },
+  {
+   "matchId": 2998359,
+   "ligaId": 53794,
+   "seasonId": 2026,
+   "matchDay": 25,
+   "kickoffDate": "2027-04-10",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2027-04-10T10:15:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166685,
+    "name": "TSV Grünwald",
+    "clubId": 655,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2998360,
+   "ligaId": 53794,
+   "seasonId": 2026,
+   "matchDay": 25,
+   "kickoffDate": "2027-01-30",
+   "kickoffTime": "13:30",
+   "timeTbd": false,
+   "kickoffUtc": "2027-01-30T12:30:00.000Z",
+   "home": {
+    "id": 166685,
+    "name": "TSV Grünwald",
+    "clubId": 655,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2998361,
+   "ligaId": 53794,
+   "seasonId": 2026,
+   "matchDay": 25,
+   "kickoffDate": "2027-02-27",
+   "kickoffTime": "12:15",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-27T11:15:00.000Z",
+   "home": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 166718,
+    "name": "Haching Baskets 2",
+    "clubId": 1138,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 2998362,
+   "ligaId": 53794,
+   "seasonId": 2026,
+   "matchDay": 25,
+   "kickoffDate": "2027-02-14",
+   "kickoffTime": "12:00",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-14T11:00:00.000Z",
+   "home": {
+    "id": 166718,
+    "name": "Haching Baskets 2",
+    "clubId": 1138,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 313003,
+    "name": "AK Tigers München 2",
+    "clubId": 4526,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
+   "forfeitBy": null,
+   "competitionType": "regular"
   }
  ]
 }
