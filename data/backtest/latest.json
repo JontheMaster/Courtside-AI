@@ -1,5 +1,5 @@
 {
- "createdAt": "2026-12-15T16:47:36.979Z",
+ "createdAt": "2026-12-16T08:03:15.043Z",
  "method": "walk-forward; Historie = Spiele mit Anpfiff vor dem Zielspiel; nur reguläre Ligaspiele",
  "dataSettings": {
   "useUnconfirmedResults": true,
@@ -31054,20 +31054,20 @@
    "models": {
     "baseline": {
      "overall": {
-      "n": 3339,
+      "n": 3340,
       "reliable": true,
-      "accuracy": 0.6757,
+      "accuracy": 0.6754,
       "accuracyCI": [
-       0.66,
+       0.659,
        0.691
       ],
       "brier": 0.2037,
-      "logLoss": 0.5909,
+      "logLoss": 0.591,
       "mae": 23.14,
       "homeWinAccuracy": 0.7715,
-      "awayWinAccuracy": 0.5614,
+      "awayWinAccuracy": 0.561,
       "homeWins": 1816,
-      "awayWins": 1523
+      "awayWins": 1524
      },
      "calibration": [
       {
@@ -31082,12 +31082,12 @@
       },
       {
        "range": "60–70 %",
-       "n": 867,
+       "n": 868,
        "predicted": 0.646,
        "observed": 0.627,
        "ci": [
-        0.595,
-        0.659
+        0.594,
+        0.658
        ]
       },
       {
@@ -33045,20 +33045,20 @@
       },
       {
        "ligaId": 55569,
-       "n": 35,
+       "n": 36,
        "reliable": true,
-       "accuracy": 0.7429,
+       "accuracy": 0.7222,
        "accuracyCI": [
-        0.579,
-        0.858
+        0.56,
+        0.842
        ],
-       "brier": 0.1974,
-       "logLoss": 0.5712,
-       "mae": 14.52,
+       "brier": 0.204,
+       "logLoss": 0.5854,
+       "mae": 14.46,
        "homeWinAccuracy": 0.8,
-       "awayWinAccuracy": 0.6667,
+       "awayWinAccuracy": 0.625,
        "homeWins": 20,
-       "awayWins": 15
+       "awayWins": 16
       },
       {
        "ligaId": 55570,
@@ -33880,20 +33880,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1404,
+       "n": 1405,
        "reliable": true,
-       "accuracy": 0.6887,
+       "accuracy": 0.6883,
        "accuracyCI": [
         0.664,
         0.712
        ],
-       "brier": 0.2021,
-       "logLoss": 0.5874,
+       "brier": 0.2023,
+       "logLoss": 0.5877,
        "mae": 18.11,
        "homeWinAccuracy": 0.7704,
-       "awayWinAccuracy": 0.5855,
+       "awayWinAccuracy": 0.5845,
        "homeWins": 784,
-       "awayWins": 620
+       "awayWins": 621
       },
       {
        "ageGroup": "U18",
@@ -34001,20 +34001,20 @@
       },
       {
        "bucket": "6+ Spiele",
-       "n": 335,
+       "n": 336,
        "reliable": true,
-       "accuracy": 0.7134,
+       "accuracy": 0.7113,
        "accuracyCI": [
-        0.663,
-        0.759
+        0.661,
+        0.757
        ],
-       "brier": 0.1849,
-       "logLoss": 0.5448,
-       "mae": 17.53,
+       "brier": 0.1857,
+       "logLoss": 0.5464,
+       "mae": 17.51,
        "homeWinAccuracy": 0.7554,
-       "awayWinAccuracy": 0.6623,
+       "awayWinAccuracy": 0.6579,
        "homeWins": 184,
-       "awayWins": 151
+       "awayWins": 152
       }
      ],
      "series": [
@@ -54051,6 +54051,12 @@
        "n": 3339,
        "accuracy": 0.6757,
        "brier": 0.2037
+      },
+      {
+       "date": "2026-12-15",
+       "n": 3340,
+       "accuracy": 0.6754,
+       "brier": 0.2037
       }
      ],
      "scatter": [
@@ -64823,6 +64829,10 @@
        -17
       ],
       [
+       7.3,
+       -5
+      ],
+      [
        0,
        13
       ],
@@ -67414,20 +67424,20 @@
     },
     "elo": {
      "overall": {
-      "n": 3339,
+      "n": 3340,
       "reliable": true,
-      "accuracy": 0.6849,
+      "accuracy": 0.6847,
       "accuracyCI": [
        0.669,
        0.7
       ],
-      "brier": 0.1982,
-      "logLoss": 0.5781,
+      "brier": 0.1983,
+      "logLoss": 0.5783,
       "mae": 22.11,
       "homeWinAccuracy": 0.7952,
-      "awayWinAccuracy": 0.5535,
+      "awayWinAccuracy": 0.5531,
       "homeWins": 1816,
-      "awayWins": 1523
+      "awayWins": 1524
      },
      "calibration": [
       {
@@ -67442,12 +67452,12 @@
       },
       {
        "range": "60–70 %",
-       "n": 818,
+       "n": 819,
        "predicted": 0.645,
-       "observed": 0.654,
+       "observed": 0.653,
        "ci": [
-        0.621,
-        0.686
+        0.62,
+        0.685
        ]
       },
       {
@@ -69405,20 +69415,20 @@
       },
       {
        "ligaId": 55569,
-       "n": 35,
+       "n": 36,
        "reliable": true,
-       "accuracy": 0.6857,
+       "accuracy": 0.6667,
        "accuracyCI": [
-        0.52,
-        0.814
+        0.503,
+        0.798
        ],
-       "brier": 0.1812,
-       "logLoss": 0.5372,
-       "mae": 13.69,
+       "brier": 0.187,
+       "logLoss": 0.5495,
+       "mae": 13.65,
        "homeWinAccuracy": 0.75,
-       "awayWinAccuracy": 0.6,
+       "awayWinAccuracy": 0.5625,
        "homeWins": 20,
-       "awayWins": 15
+       "awayWins": 16
       },
       {
        "ligaId": 55570,
@@ -70240,20 +70250,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1404,
+       "n": 1405,
        "reliable": true,
-       "accuracy": 0.6852,
+       "accuracy": 0.6847,
        "accuracyCI": [
         0.66,
-        0.709
+        0.708
        ],
-       "brier": 0.1971,
-       "logLoss": 0.5758,
-       "mae": 17.17,
+       "brier": 0.1972,
+       "logLoss": 0.5761,
+       "mae": 17.16,
        "homeWinAccuracy": 0.7742,
-       "awayWinAccuracy": 0.5726,
+       "awayWinAccuracy": 0.5717,
        "homeWins": 784,
-       "awayWins": 620
+       "awayWins": 621
       },
       {
        "ageGroup": "U18",
@@ -70361,20 +70371,20 @@
       },
       {
        "bucket": "6+ Spiele",
-       "n": 335,
+       "n": 336,
        "reliable": true,
-       "accuracy": 0.7522,
+       "accuracy": 0.75,
        "accuracyCI": [
-        0.703,
-        0.795
+        0.701,
+        0.793
        ],
-       "brier": 0.1704,
-       "logLoss": 0.5101,
-       "mae": 16.39,
+       "brier": 0.171,
+       "logLoss": 0.5115,
+       "mae": 16.38,
        "homeWinAccuracy": 0.788,
-       "awayWinAccuracy": 0.7086,
+       "awayWinAccuracy": 0.7039,
        "homeWins": 184,
-       "awayWins": 151
+       "awayWins": 152
       }
      ],
      "series": [
@@ -90411,6 +90421,12 @@
        "n": 3339,
        "accuracy": 0.6849,
        "brier": 0.1982
+      },
+      {
+       "date": "2026-12-15",
+       "n": 3340,
+       "accuracy": 0.6847,
+       "brier": 0.1983
       }
      ],
      "scatter": [
@@ -101183,6 +101199,10 @@
        -17
       ],
       [
+       7.2,
+       -5
+      ],
+      [
        0,
        13
       ],
@@ -103774,20 +103794,20 @@
     },
     "rating": {
      "overall": {
-      "n": 3339,
+      "n": 3340,
       "reliable": true,
-      "accuracy": 0.7104,
+      "accuracy": 0.7102,
       "accuracyCI": [
        0.695,
-       0.726
+       0.725
       ],
       "brier": 0.1856,
-      "logLoss": 0.546,
+      "logLoss": 0.5462,
       "mae": 21.54,
       "homeWinAccuracy": 0.8232,
-      "awayWinAccuracy": 0.5758,
+      "awayWinAccuracy": 0.5755,
       "homeWins": 1816,
-      "awayWins": 1523
+      "awayWins": 1524
      },
      "calibration": [
       {
@@ -103812,12 +103832,12 @@
       },
       {
        "range": "70–80 %",
-       "n": 596,
+       "n": 597,
        "predicted": 0.748,
-       "observed": 0.718,
+       "observed": 0.717,
        "ci": [
-        0.681,
-        0.753
+        0.679,
+        0.752
        ]
       },
       {
@@ -105765,20 +105785,20 @@
       },
       {
        "ligaId": 55569,
-       "n": 35,
+       "n": 36,
        "reliable": true,
-       "accuracy": 0.7429,
+       "accuracy": 0.7222,
        "accuracyCI": [
-        0.579,
-        0.858
+        0.56,
+        0.842
        ],
-       "brier": 0.1725,
-       "logLoss": 0.5019,
-       "mae": 12.39,
+       "brier": 0.1819,
+       "logLoss": 0.5229,
+       "mae": 12.37,
        "homeWinAccuracy": 0.9,
-       "awayWinAccuracy": 0.5333,
+       "awayWinAccuracy": 0.5,
        "homeWins": 20,
-       "awayWins": 15
+       "awayWins": 16
       },
       {
        "ligaId": 55570,
@@ -106600,20 +106620,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1404,
+       "n": 1405,
        "reliable": true,
-       "accuracy": 0.708,
+       "accuracy": 0.7075,
        "accuracyCI": [
-        0.684,
+        0.683,
         0.731
        ],
-       "brier": 0.1873,
-       "logLoss": 0.5523,
-       "mae": 16.58,
+       "brier": 0.1875,
+       "logLoss": 0.5528,
+       "mae": 16.57,
        "homeWinAccuracy": 0.824,
-       "awayWinAccuracy": 0.5613,
+       "awayWinAccuracy": 0.5604,
        "homeWins": 784,
-       "awayWins": 620
+       "awayWins": 621
       },
       {
        "ageGroup": "U18",
@@ -106721,20 +106741,20 @@
       },
       {
        "bucket": "6+ Spiele",
-       "n": 335,
+       "n": 336,
        "reliable": true,
-       "accuracy": 0.7493,
+       "accuracy": 0.747,
        "accuracyCI": [
-        0.7,
-        0.793
+        0.698,
+        0.791
        ],
-       "brier": 0.1642,
-       "logLoss": 0.4965,
-       "mae": 15.32,
+       "brier": 0.1652,
+       "logLoss": 0.4988,
+       "mae": 15.31,
        "homeWinAccuracy": 0.8098,
-       "awayWinAccuracy": 0.6755,
+       "awayWinAccuracy": 0.6711,
        "homeWins": 184,
-       "awayWins": 151
+       "awayWins": 152
       }
      ],
      "series": [
@@ -126771,6 +126791,12 @@
        "n": 3339,
        "accuracy": 0.7104,
        "brier": 0.1856
+      },
+      {
+       "date": "2026-12-15",
+       "n": 3340,
+       "accuracy": 0.7102,
+       "brier": 0.1856
       }
      ],
      "scatter": [
@@ -137543,6 +137569,10 @@
        -17
       ],
       [
+       6.4,
+       -5
+      ],
+      [
        3,
        13
       ],
@@ -140134,20 +140164,20 @@
     },
     "ml": {
      "overall": {
-      "n": 2971,
+      "n": 2972,
       "reliable": true,
-      "accuracy": 0.7179,
+      "accuracy": 0.7177,
       "accuracyCI": [
        0.701,
        0.734
       ],
-      "brier": 0.1803,
-      "logLoss": 0.5349,
-      "mae": 20.82,
+      "brier": 0.1804,
+      "logLoss": 0.535,
+      "mae": 20.81,
       "homeWinAccuracy": 0.7613,
-      "awayWinAccuracy": 0.6667,
+      "awayWinAccuracy": 0.6662,
       "homeWins": 1609,
-      "awayWins": 1362
+      "awayWins": 1363
      },
      "calibration": [
       {
@@ -140162,12 +140192,12 @@
       },
       {
        "range": "60–70 %",
-       "n": 668,
+       "n": 669,
        "predicted": 0.649,
-       "observed": 0.624,
+       "observed": 0.623,
        "ci": [
-        0.587,
-        0.66
+        0.586,
+        0.659
        ]
       },
       {
@@ -141581,20 +141611,20 @@
       },
       {
        "ligaId": 55569,
-       "n": 31,
+       "n": 32,
        "reliable": true,
-       "accuracy": 0.7419,
+       "accuracy": 0.7188,
        "accuracyCI": [
-        0.568,
-        0.863
+        0.546,
+        0.844
        ],
-       "brier": 0.173,
-       "logLoss": 0.5134,
-       "mae": 11.94,
+       "brier": 0.1804,
+       "logLoss": 0.5292,
+       "mae": 11.93,
        "homeWinAccuracy": 0.7647,
-       "awayWinAccuracy": 0.7143,
+       "awayWinAccuracy": 0.6667,
        "homeWins": 17,
-       "awayWins": 14
+       "awayWins": 15
       },
       {
        "ligaId": 53709,
@@ -142960,20 +142990,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1259,
+       "n": 1260,
        "reliable": true,
-       "accuracy": 0.7093,
+       "accuracy": 0.7087,
        "accuracyCI": [
-        0.684,
-        0.734
+        0.683,
+        0.733
        ],
-       "brier": 0.1849,
-       "logLoss": 0.5473,
+       "brier": 0.1851,
+       "logLoss": 0.5477,
        "mae": 16.19,
        "homeWinAccuracy": 0.7514,
-       "awayWinAccuracy": 0.6565,
+       "awayWinAccuracy": 0.6554,
        "homeWins": 700,
-       "awayWins": 559
+       "awayWins": 560
       },
       {
        "ageGroup": "U14",
@@ -143081,20 +143111,20 @@
       },
       {
        "bucket": "6+ Spiele",
-       "n": 335,
+       "n": 336,
        "reliable": true,
-       "accuracy": 0.7582,
+       "accuracy": 0.756,
        "accuracyCI": [
-        0.71,
-        0.801
+        0.707,
+        0.799
        ],
-       "brier": 0.1613,
-       "logLoss": 0.496,
-       "mae": 15.28,
+       "brier": 0.162,
+       "logLoss": 0.4975,
+       "mae": 15.27,
        "homeWinAccuracy": 0.8098,
-       "awayWinAccuracy": 0.6954,
+       "awayWinAccuracy": 0.6908,
        "homeWins": 184,
-       "awayWins": 151
+       "awayWins": 152
       }
      ],
      "series": [
@@ -160923,6 +160953,12 @@
        "n": 2971,
        "accuracy": 0.7179,
        "brier": 0.1803
+      },
+      {
+       "date": "2026-12-15",
+       "n": 2972,
+       "accuracy": 0.7177,
+       "brier": 0.1804
       }
      ],
      "scatter": [
@@ -172809,100 +172845,104 @@
       [
        -3.7,
        6
+      ],
+      [
+       6.6,
+       -5
       ]
      ]
     }
    },
    "vsBaseline": {
     "elo": {
-     "n": 3339,
-     "diff": -0.0054,
+     "n": 3340,
+     "diff": -0.0055,
      "ci": [
-      -0.0084,
-      -0.0025
+      -0.0083,
+      -0.0026
      ]
     },
     "rating": {
-     "n": 3339,
+     "n": 3340,
      "diff": -0.0181,
      "ci": [
-      -0.0219,
-      -0.0142
+      -0.0217,
+      -0.014
      ]
     },
     "ml": {
-     "n": 2971,
+     "n": 2972,
      "diff": -0.0179,
      "ci": [
-      -0.0225,
+      -0.0229,
       -0.0127
      ]
     }
    },
    "sameGamesAsMl": {
     "baseline": {
-     "n": 2971,
+     "n": 2972,
      "reliable": true,
-     "accuracy": 0.69,
+     "accuracy": 0.6898,
      "accuracyCI": [
       0.673,
       0.706
      ],
-     "brier": 0.1982,
-     "logLoss": 0.5788,
+     "brier": 0.1983,
+     "logLoss": 0.5789,
      "mae": 22.77,
      "homeWinAccuracy": 0.7564,
-     "awayWinAccuracy": 0.6116,
+     "awayWinAccuracy": 0.6112,
      "homeWins": 1609,
-     "awayWins": 1362
+     "awayWins": 1363
     },
     "elo": {
-     "n": 2971,
+     "n": 2972,
      "reliable": true,
-     "accuracy": 0.7035,
+     "accuracy": 0.7032,
      "accuracyCI": [
       0.687,
-      0.72
+      0.719
      ],
-     "brier": 0.1917,
-     "logLoss": 0.5637,
+     "brier": 0.1918,
+     "logLoss": 0.5639,
      "mae": 21.6,
      "homeWinAccuracy": 0.7812,
-     "awayWinAccuracy": 0.6116,
+     "awayWinAccuracy": 0.6112,
      "homeWins": 1609,
-     "awayWins": 1362
+     "awayWins": 1363
     },
     "rating": {
-     "n": 2971,
+     "n": 2972,
      "reliable": true,
-     "accuracy": 0.7274,
+     "accuracy": 0.7271,
      "accuracyCI": [
       0.711,
       0.743
      ],
-     "brier": 0.1781,
-     "logLoss": 0.5287,
+     "brier": 0.1782,
+     "logLoss": 0.529,
      "mae": 21.01,
      "homeWinAccuracy": 0.8111,
-     "awayWinAccuracy": 0.6285,
+     "awayWinAccuracy": 0.628,
      "homeWins": 1609,
-     "awayWins": 1362
+     "awayWins": 1363
     },
     "ml": {
-     "n": 2971,
+     "n": 2972,
      "reliable": true,
-     "accuracy": 0.7179,
+     "accuracy": 0.7177,
      "accuracyCI": [
       0.701,
       0.734
      ],
-     "brier": 0.1803,
-     "logLoss": 0.5349,
-     "mae": 20.82,
+     "brier": 0.1804,
+     "logLoss": 0.535,
+     "mae": 20.81,
      "homeWinAccuracy": 0.7613,
-     "awayWinAccuracy": 0.6667,
+     "awayWinAccuracy": 0.6662,
      "homeWins": 1609,
-     "awayWins": 1362
+     "awayWins": 1363
     }
    }
   }
