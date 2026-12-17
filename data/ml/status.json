@@ -1,5 +1,5 @@
 {
- "createdAt": "2026-12-17T00:56:56.781Z",
+ "createdAt": "2026-12-17T14:24:30.668Z",
  "activeLive": true,
  "reason": "Schlägt die Baseline im Backtest auf 2971 Spielen (Brier 0,180 vs. 0,198).",
  "sameGames": {
@@ -13,7 +13,7 @@
    ],
    "brier": 0.1982,
    "logLoss": 0.5789,
-   "mae": 22.78,
+   "mae": 22.77,
    "homeWinAccuracy": 0.7564,
    "awayWinAccuracy": 0.6116,
    "homeWins": 1609,
@@ -44,8 +44,8 @@
     0.743
    ],
    "brier": 0.1781,
-   "logLoss": 0.5288,
-   "mae": 21.02,
+   "logLoss": 0.5289,
+   "mae": 21.01,
    "homeWinAccuracy": 0.8111,
    "awayWinAccuracy": 0.6285,
    "homeWins": 1609,
