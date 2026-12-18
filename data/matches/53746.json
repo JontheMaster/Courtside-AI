@@ -304,15 +304,15 @@
    "timeTbd": false,
    "kickoffUtc": "2026-12-20T16:00:00.000Z",
    "home": {
-    "id": 168877,
-    "name": "BC Hellenen München",
-    "clubId": 104,
-    "forfeit": false
-   },
-   "guest": {
     "id": 220904,
     "name": "MTSV Schwabing 2",
     "clubId": 924,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 168877,
+    "name": "BC Hellenen München",
+    "clubId": 104,
     "forfeit": false
    },
    "homeScore": null,
@@ -1130,7 +1130,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1564,15 +1564,15 @@
    "timeTbd": false,
    "kickoffUtc": "2027-01-30T13:30:00.000Z",
    "home": {
-    "id": 220904,
-    "name": "MTSV Schwabing 2",
-    "clubId": 924,
-    "forfeit": false
-   },
-   "guest": {
     "id": 168877,
     "name": "BC Hellenen München",
     "clubId": 104,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 220904,
+    "name": "MTSV Schwabing 2",
+    "clubId": 924,
     "forfeit": false
    },
    "homeScore": null,
