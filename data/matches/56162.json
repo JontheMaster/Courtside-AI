@@ -104,9 +104,9 @@
    "seasonId": 2026,
    "matchDay": 1,
    "kickoffDate": "2027-02-27",
-   "kickoffTime": "12:31",
+   "kickoffTime": "15:00",
    "timeTbd": false,
-   "kickoffUtc": "2027-02-27T11:31:00.000Z",
+   "kickoffUtc": "2027-02-27T14:00:00.000Z",
    "home": {
     "id": 166641,
     "name": "TV Fürth 1860",
@@ -875,10 +875,10 @@
     "clubId": 4938,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 62,
+   "guestScore": 65,
    "confirmed": false,
-   "status": "missing_result",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },

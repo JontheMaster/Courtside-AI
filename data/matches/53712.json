@@ -887,10 +887,10 @@
    "ligaId": 53712,
    "seasonId": 2026,
    "matchDay": 7,
-   "kickoffDate": "2026-12-06",
+   "kickoffDate": "2027-02-06",
    "kickoffTime": "15:30",
    "timeTbd": false,
-   "kickoffUtc": "2026-12-06T14:30:00.000Z",
+   "kickoffUtc": "2027-02-06T14:30:00.000Z",
    "home": {
     "id": 159777,
     "name": "SC Großschwarzenlohe 2",
@@ -906,7 +906,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "cancelled",
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1157,7 +1157,7 @@
    },
    "homeScore": 74,
    "guestScore": 63,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1186,7 +1186,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1213,7 +1213,7 @@
    },
    "homeScore": 90,
    "guestScore": 55,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1269,7 +1269,7 @@
    },
    "homeScore": 87,
    "guestScore": 48,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"

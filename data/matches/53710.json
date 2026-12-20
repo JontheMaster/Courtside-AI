@@ -1017,7 +1017,7 @@
    },
    "homeScore": 46,
    "guestScore": 61,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1045,7 +1045,7 @@
    },
    "homeScore": 48,
    "guestScore": 63,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1073,7 +1073,7 @@
    },
    "homeScore": 122,
    "guestScore": 31,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1101,7 +1101,7 @@
    },
    "homeScore": 78,
    "guestScore": 58,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1129,7 +1129,7 @@
    },
    "homeScore": 61,
    "guestScore": 70,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1267,10 +1267,10 @@
     "clubId": 1376,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
+   "homeScore": 61,
+   "guestScore": 38,
    "confirmed": false,
-   "status": "scheduled",
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -2399,10 +2399,10 @@
    "ligaId": 53710,
    "seasonId": 2026,
    "matchDay": 18,
-   "kickoffDate": "2027-04-18",
-   "kickoffTime": "17:00",
+   "kickoffDate": "2027-01-09",
+   "kickoffTime": "19:30",
    "timeTbd": false,
-   "kickoffUtc": "2027-04-18T15:00:00.000Z",
+   "kickoffUtc": "2027-01-09T18:30:00.000Z",
    "home": {
     "id": 157715,
     "name": "FC Tegernheim",
