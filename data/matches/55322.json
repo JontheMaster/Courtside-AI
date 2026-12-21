@@ -83,7 +83,7 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 198095,
@@ -91,11 +91,11 @@
     "clubId": 602,
     "forfeit": false
    },
-   "homeScore": 48,
-   "guestScore": 86,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -167,7 +167,7 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 322858,
@@ -179,7 +179,7 @@
    "guestScore": null,
    "confirmed": true,
    "status": "cancelled",
-   "forfeitBy": null,
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -229,13 +229,13 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
    "status": "cancelled",
-   "forfeitBy": null,
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -279,7 +279,7 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 183131,
@@ -291,7 +291,7 @@
    "guestScore": null,
    "confirmed": false,
    "status": "cancelled",
-   "forfeitBy": null,
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -369,13 +369,13 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -453,13 +453,13 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -503,7 +503,7 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 183290,
@@ -514,8 +514,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -565,13 +565,13 @@
     "id": 264881,
     "name": "CYBEX Talents BBC Bayreuth",
     "clubId": 1660,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   }
  ]
