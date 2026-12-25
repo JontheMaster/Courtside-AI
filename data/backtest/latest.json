@@ -1,5 +1,5 @@
 {
- "createdAt": "2026-12-23T19:58:16.386Z",
+ "createdAt": "2026-12-25T16:34:13.640Z",
  "method": "walk-forward; Historie = Spiele mit Anpfiff vor dem Zielspiel; nur reguläre Ligaspiele",
  "dataSettings": {
   "useUnconfirmedResults": true,
@@ -6358,7 +6358,7 @@
        0.74
       ],
       "brier": 0.1945,
-      "logLoss": 0.558,
+      "logLoss": 0.5579,
       "mae": 20.91,
       "homeWinAccuracy": 0.6912,
       "awayWinAccuracy": 0.6333,
@@ -6546,8 +6546,8 @@
         0.623,
         0.984
        ],
-       "brier": 0.0928,
-       "logLoss": 0.2988,
+       "brier": 0.0925,
+       "logLoss": 0.2982,
        "mae": 11.37,
        "homeWinAccuracy": 0.8,
        "awayWinAccuracy": 1,
@@ -6872,7 +6872,7 @@
         0.724
        ],
        "brier": 0.2118,
-       "logLoss": 0.5964,
+       "logLoss": 0.5962,
        "mae": 18.75,
        "homeWinAccuracy": 0.6667,
        "awayWinAccuracy": 0.5,
@@ -6958,8 +6958,8 @@
         0.57,
         0.934
        ],
-       "brier": 0.1123,
-       "logLoss": 0.3575,
+       "brier": 0.1121,
+       "logLoss": 0.3571,
        "mae": 18.58,
        "homeWinAccuracy": 0.875,
        "awayWinAccuracy": 0.75,
@@ -8247,7 +8247,7 @@
        -5
       ],
       [
-       -3.4,
+       -3.3,
        -22
       ]
      ]
@@ -8272,10 +8272,10 @@
     },
     "ml": {
      "n": 128,
-     "diff": -0.0157,
+     "diff": -0.0158,
      "ci": [
       -0.0369,
-      0.0078
+      0.0077
      ]
     }
    },
@@ -8337,7 +8337,7 @@
       0.74
      ],
      "brier": 0.1945,
-     "logLoss": 0.558,
+     "logLoss": 0.5579,
      "mae": 20.91,
      "homeWinAccuracy": 0.6912,
      "awayWinAccuracy": 0.6333,
@@ -27176,7 +27176,7 @@
         0.854
        ],
        "brier": 0.1708,
-       "logLoss": 0.5295,
+       "logLoss": 0.5294,
        "mae": 15.17,
        "homeWinAccuracy": 0.8,
        "awayWinAccuracy": 0.7083,
@@ -27571,7 +27571,7 @@
         0.84
        ],
        "brier": 0.1694,
-       "logLoss": 0.5204,
+       "logLoss": 0.5203,
        "mae": 15.36,
        "homeWinAccuracy": 0.8222,
        "awayWinAccuracy": 0.6765,
@@ -32399,7 +32399,7 @@
        -5
       ],
       [
-       -3.4,
+       -3.3,
        -22
       ]
      ]
@@ -32502,9 +32502,9 @@
    "models": {
     "baseline": {
      "overall": {
-      "n": 3509,
+      "n": 3510,
       "reliable": true,
-      "accuracy": 0.6757,
+      "accuracy": 0.6758,
       "accuracyCI": [
        0.66,
        0.691
@@ -32513,19 +32513,19 @@
       "logLoss": 0.5876,
       "mae": 23.16,
       "homeWinAccuracy": 0.7685,
-      "awayWinAccuracy": 0.5643,
+      "awayWinAccuracy": 0.5645,
       "homeWins": 1914,
-      "awayWins": 1595
+      "awayWins": 1596
      },
      "calibration": [
       {
        "range": "50–60 %",
-       "n": 1371,
+       "n": 1372,
        "predicted": 0.55,
-       "observed": 0.565,
+       "observed": 0.566,
        "ci": [
         0.539,
-        0.591
+        0.592
        ]
       },
       {
@@ -34153,20 +34153,20 @@
       },
       {
        "ligaId": 54507,
-       "n": 17,
+       "n": 18,
        "reliable": false,
-       "accuracy": 0.7647,
+       "accuracy": 0.7778,
        "accuracyCI": [
-        0.527,
-        0.904
+        0.548,
+        0.91
        ],
-       "brier": 0.1657,
-       "logLoss": 0.502,
-       "mae": 27.46,
+       "brier": 0.1656,
+       "logLoss": 0.5028,
+       "mae": 26.63,
        "homeWinAccuracy": 0.8889,
-       "awayWinAccuracy": 0.625,
+       "awayWinAccuracy": 0.6667,
        "homeWins": 9,
-       "awayWins": 8
+       "awayWins": 9
       },
       {
        "ligaId": 54508,
@@ -35311,20 +35311,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1458,
+       "n": 1459,
        "reliable": true,
-       "accuracy": 0.6886,
+       "accuracy": 0.6888,
        "accuracyCI": [
-        0.664,
+        0.665,
         0.712
        ],
-       "brier": 0.2012,
-       "logLoss": 0.5849,
-       "mae": 18.05,
+       "brier": 0.2011,
+       "logLoss": 0.5848,
+       "mae": 18.04,
        "homeWinAccuracy": 0.7696,
-       "awayWinAccuracy": 0.5857,
+       "awayWinAccuracy": 0.5863,
        "homeWins": 816,
-       "awayWins": 642
+       "awayWins": 643
       },
       {
        "ageGroup": "U18",
@@ -35415,20 +35415,20 @@
       },
       {
        "bucket": "3–5 Spiele",
-       "n": 1153,
+       "n": 1154,
        "reliable": true,
-       "accuracy": 0.719,
+       "accuracy": 0.7192,
        "accuracyCI": [
-        0.692,
+        0.693,
         0.744
        ],
        "brier": 0.1831,
        "logLoss": 0.5442,
-       "mae": 21.24,
+       "mae": 21.23,
        "homeWinAccuracy": 0.75,
-       "awayWinAccuracy": 0.6786,
+       "awayWinAccuracy": 0.6793,
        "homeWins": 652,
-       "awayWins": 501
+       "awayWins": 502
       },
       {
        "bucket": "6+ Spiele",
@@ -55949,19 +55949,19 @@
        "date": "2026-12-19",
        "n": 3417,
        "accuracy": 0.6757,
-       "brier": 0.2032
+       "brier": 0.2033
       },
       {
        "date": "2026-12-19",
        "n": 3418,
-       "accuracy": 0.6755,
-       "brier": 0.2033
+       "accuracy": 0.6758,
+       "brier": 0.2032
       },
       {
        "date": "2026-12-19",
        "n": 3419,
        "accuracy": 0.6756,
-       "brier": 0.2032
+       "brier": 0.2033
       },
       {
        "date": "2026-12-19",
@@ -55973,24 +55973,24 @@
        "date": "2026-12-19",
        "n": 3421,
        "accuracy": 0.6758,
-       "brier": 0.2031
-      },
-      {
-       "date": "2026-12-19",
-       "n": 3422,
-       "accuracy": 0.6756,
        "brier": 0.2032
       },
       {
        "date": "2026-12-19",
+       "n": 3422,
+       "accuracy": 0.6759,
+       "brier": 0.2031
+      },
+      {
+       "date": "2026-12-19",
        "n": 3423,
-       "accuracy": 0.6754,
-       "brier": 0.2033
+       "accuracy": 0.6757,
+       "brier": 0.2032
       },
       {
        "date": "2026-12-19",
        "n": 3424,
-       "accuracy": 0.6752,
+       "accuracy": 0.6755,
        "brier": 0.2033
       },
       {
@@ -56026,7 +56026,7 @@
       {
        "date": "2026-12-19",
        "n": 3430,
-       "accuracy": 0.6755,
+       "accuracy": 0.6758,
        "brier": 0.2032
       },
       {
@@ -56042,22 +56042,22 @@
        "brier": 0.2032
       },
       {
-       "date": "2026-12-20",
+       "date": "2026-12-19",
        "n": 3433,
        "accuracy": 0.6758,
-       "brier": 0.2031
-      },
-      {
-       "date": "2026-12-20",
-       "n": 3434,
-       "accuracy": 0.6756,
        "brier": 0.2032
       },
       {
        "date": "2026-12-20",
+       "n": 3434,
+       "accuracy": 0.6759,
+       "brier": 0.2031
+      },
+      {
+       "date": "2026-12-20",
        "n": 3435,
-       "accuracy": 0.6754,
-       "brier": 0.2033
+       "accuracy": 0.6757,
+       "brier": 0.2032
       },
       {
        "date": "2026-12-20",
@@ -56074,7 +56074,7 @@
       {
        "date": "2026-12-20",
        "n": 3438,
-       "accuracy": 0.6754,
+       "accuracy": 0.6757,
        "brier": 0.2032
       },
       {
@@ -56092,13 +56092,13 @@
       {
        "date": "2026-12-20",
        "n": 3441,
-       "accuracy": 0.6754,
-       "brier": 0.2032
+       "accuracy": 0.6757,
+       "brier": 0.2031
       },
       {
        "date": "2026-12-20",
        "n": 3442,
-       "accuracy": 0.6752,
+       "accuracy": 0.6755,
        "brier": 0.2032
       },
       {
@@ -56111,7 +56111,7 @@
        "date": "2026-12-20",
        "n": 3444,
        "accuracy": 0.6754,
-       "brier": 0.2031
+       "brier": 0.2032
       },
       {
        "date": "2026-12-20",
@@ -56122,8 +56122,8 @@
       {
        "date": "2026-12-20",
        "n": 3446,
-       "accuracy": 0.6753,
-       "brier": 0.2032
+       "accuracy": 0.6756,
+       "brier": 0.2031
       },
       {
        "date": "2026-12-20",
@@ -56141,7 +56141,7 @@
        "date": "2026-12-20",
        "n": 3449,
        "accuracy": 0.6756,
-       "brier": 0.203
+       "brier": 0.2031
       },
       {
        "date": "2026-12-20",
@@ -56152,14 +56152,14 @@
       {
        "date": "2026-12-20",
        "n": 3451,
-       "accuracy": 0.6755,
+       "accuracy": 0.6757,
        "brier": 0.203
       },
       {
        "date": "2026-12-20",
        "n": 3452,
        "accuracy": 0.6756,
-       "brier": 0.2029
+       "brier": 0.203
       },
       {
        "date": "2026-12-20",
@@ -56177,7 +56177,7 @@
        "date": "2026-12-20",
        "n": 3455,
        "accuracy": 0.6758,
-       "brier": 0.2028
+       "brier": 0.2029
       },
       {
        "date": "2026-12-20",
@@ -56195,18 +56195,18 @@
        "date": "2026-12-20",
        "n": 3458,
        "accuracy": 0.6761,
-       "brier": 0.2028
+       "brier": 0.2027
       },
       {
        "date": "2026-12-20",
        "n": 3459,
-       "accuracy": 0.6759,
+       "accuracy": 0.6762,
        "brier": 0.2028
       },
       {
        "date": "2026-12-20",
        "n": 3460,
-       "accuracy": 0.6757,
+       "accuracy": 0.676,
        "brier": 0.2028
       },
       {
@@ -56219,7 +56219,7 @@
        "date": "2026-12-20",
        "n": 3462,
        "accuracy": 0.6759,
-       "brier": 0.2027
+       "brier": 0.2028
       },
       {
        "date": "2026-12-20",
@@ -56230,7 +56230,7 @@
       {
        "date": "2026-12-20",
        "n": 3464,
-       "accuracy": 0.6758,
+       "accuracy": 0.6761,
        "brier": 0.2027
       },
       {
@@ -56243,7 +56243,7 @@
        "date": "2026-12-20",
        "n": 3466,
        "accuracy": 0.676,
-       "brier": 0.2026
+       "brier": 0.2027
       },
       {
        "date": "2026-12-20",
@@ -56272,26 +56272,26 @@
       {
        "date": "2026-12-20",
        "n": 3471,
-       "accuracy": 0.6762,
-       "brier": 0.2026
+       "accuracy": 0.6765,
+       "brier": 0.2025
       },
       {
        "date": "2026-12-20",
        "n": 3472,
-       "accuracy": 0.676,
-       "brier": 0.2027
+       "accuracy": 0.6763,
+       "brier": 0.2026
       },
       {
        "date": "2026-12-20",
        "n": 3473,
-       "accuracy": 0.6758,
+       "accuracy": 0.6761,
        "brier": 0.2027
       },
       {
        "date": "2026-12-20",
        "n": 3474,
-       "accuracy": 0.6756,
-       "brier": 0.2028
+       "accuracy": 0.6759,
+       "brier": 0.2027
       },
       {
        "date": "2026-12-20",
@@ -56302,7 +56302,7 @@
       {
        "date": "2026-12-20",
        "n": 3476,
-       "accuracy": 0.6755,
+       "accuracy": 0.6758,
        "brier": 0.2027
       },
       {
@@ -56321,7 +56321,7 @@
        "date": "2026-12-20",
        "n": 3479,
        "accuracy": 0.6758,
-       "brier": 0.2026
+       "brier": 0.2027
       },
       {
        "date": "2026-12-20",
@@ -56332,7 +56332,7 @@
       {
        "date": "2026-12-20",
        "n": 3481,
-       "accuracy": 0.6757,
+       "accuracy": 0.676,
        "brier": 0.2026
       },
       {
@@ -56345,7 +56345,7 @@
        "date": "2026-12-20",
        "n": 3483,
        "accuracy": 0.6759,
-       "brier": 0.2025
+       "brier": 0.2026
       },
       {
        "date": "2026-12-20",
@@ -56362,13 +56362,13 @@
       {
        "date": "2026-12-20",
        "n": 3486,
-       "accuracy": 0.6758,
-       "brier": 0.2026
+       "accuracy": 0.6761,
+       "brier": 0.2025
       },
       {
        "date": "2026-12-20",
        "n": 3487,
-       "accuracy": 0.6757,
+       "accuracy": 0.6759,
        "brier": 0.2026
       },
       {
@@ -56381,18 +56381,18 @@
        "date": "2026-12-20",
        "n": 3489,
        "accuracy": 0.6758,
-       "brier": 0.2025
-      },
-      {
-       "date": "2026-12-20",
-       "n": 3490,
-       "accuracy": 0.6756,
        "brier": 0.2026
       },
       {
        "date": "2026-12-20",
+       "n": 3490,
+       "accuracy": 0.6759,
+       "brier": 0.2025
+      },
+      {
+       "date": "2026-12-20",
        "n": 3491,
-       "accuracy": 0.6755,
+       "accuracy": 0.6757,
        "brier": 0.2026
       },
       {
@@ -56405,7 +56405,7 @@
        "date": "2026-12-20",
        "n": 3493,
        "accuracy": 0.6756,
-       "brier": 0.2025
+       "brier": 0.2026
       },
       {
        "date": "2026-12-20",
@@ -56416,14 +56416,14 @@
       {
        "date": "2026-12-20",
        "n": 3495,
-       "accuracy": 0.6755,
-       "brier": 0.2026
+       "accuracy": 0.6758,
+       "brier": 0.2025
       },
       {
        "date": "2026-12-20",
        "n": 3496,
        "accuracy": 0.6756,
-       "brier": 0.2025
+       "brier": 0.2026
       },
       {
        "date": "2026-12-20",
@@ -56441,7 +56441,7 @@
        "date": "2026-12-20",
        "n": 3499,
        "accuracy": 0.6759,
-       "brier": 0.2024
+       "brier": 0.2025
       },
       {
        "date": "2026-12-20",
@@ -56453,7 +56453,7 @@
        "date": "2026-12-20",
        "n": 3501,
        "accuracy": 0.6761,
-       "brier": 0.2023
+       "brier": 0.2024
       },
       {
        "date": "2026-12-20",
@@ -56465,19 +56465,19 @@
        "date": "2026-12-20",
        "n": 3503,
        "accuracy": 0.6763,
-       "brier": 0.2022
+       "brier": 0.2023
       },
       {
        "date": "2026-12-20",
        "n": 3504,
-       "accuracy": 0.6761,
-       "brier": 0.2023
+       "accuracy": 0.6764,
+       "brier": 0.2022
       },
       {
        "date": "2026-12-20",
        "n": 3505,
        "accuracy": 0.6762,
-       "brier": 0.2022
+       "brier": 0.2023
       },
       {
        "date": "2026-12-20",
@@ -56488,19 +56488,25 @@
       {
        "date": "2026-12-20",
        "n": 3507,
-       "accuracy": 0.6761,
-       "brier": 0.2023
+       "accuracy": 0.6764,
+       "brier": 0.2022
       },
       {
        "date": "2026-12-20",
        "n": 3508,
-       "accuracy": 0.6759,
+       "accuracy": 0.6762,
+       "brier": 0.2023
+      },
+      {
+       "date": "2026-12-20",
+       "n": 3509,
+       "accuracy": 0.676,
        "brier": 0.2024
       },
       {
        "date": "2026-12-23",
-       "n": 3509,
-       "accuracy": 0.6757,
+       "n": 3510,
+       "accuracy": 0.6758,
        "brier": 0.2024
       }
      ],
@@ -66370,6 +66376,10 @@
        -27
       ],
       [
+       -2.6,
+       -15
+      ],
+      [
        0,
        -16
       ],
@@ -70545,29 +70555,29 @@
     },
     "elo": {
      "overall": {
-      "n": 3509,
+      "n": 3510,
       "reliable": true,
-      "accuracy": 0.6894,
+      "accuracy": 0.6895,
       "accuracyCI": [
        0.674,
-       0.704
+       0.705
       ],
       "brier": 0.1962,
       "logLoss": 0.5732,
       "mae": 22.03,
       "homeWinAccuracy": 0.7957,
-      "awayWinAccuracy": 0.5618,
+      "awayWinAccuracy": 0.562,
       "homeWins": 1914,
-      "awayWins": 1595
+      "awayWins": 1596
      },
      "calibration": [
       {
        "range": "50–60 %",
-       "n": 1485,
+       "n": 1486,
        "predicted": 0.549,
        "observed": 0.566,
        "ci": [
-        0.54,
+        0.541,
         0.591
        ]
       },
@@ -72196,20 +72206,20 @@
       },
       {
        "ligaId": 54507,
-       "n": 17,
+       "n": 18,
        "reliable": false,
-       "accuracy": 0.8235,
+       "accuracy": 0.8333,
        "accuracyCI": [
-        0.59,
-        0.938
+        0.608,
+        0.942
        ],
-       "brier": 0.1563,
-       "logLoss": 0.4858,
-       "mae": 21.52,
+       "brier": 0.1569,
+       "logLoss": 0.488,
+       "mae": 20.84,
        "homeWinAccuracy": 0.8889,
-       "awayWinAccuracy": 0.75,
+       "awayWinAccuracy": 0.7778,
        "homeWins": 9,
-       "awayWins": 8
+       "awayWins": 9
       },
       {
        "ligaId": 54508,
@@ -73354,20 +73364,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1458,
+       "n": 1459,
        "reliable": true,
-       "accuracy": 0.6893,
+       "accuracy": 0.6895,
        "accuracyCI": [
         0.665,
         0.713
        ],
        "brier": 0.1951,
        "logLoss": 0.5712,
-       "mae": 17.07,
+       "mae": 17.06,
        "homeWinAccuracy": 0.7757,
-       "awayWinAccuracy": 0.5794,
+       "awayWinAccuracy": 0.5801,
        "homeWins": 816,
-       "awayWins": 642
+       "awayWins": 643
       },
       {
        "ageGroup": "U18",
@@ -73458,20 +73468,20 @@
       },
       {
        "bucket": "3–5 Spiele",
-       "n": 1153,
+       "n": 1154,
        "reliable": true,
-       "accuracy": 0.7433,
+       "accuracy": 0.7435,
        "accuracyCI": [
-        0.717,
+        0.718,
         0.768
        ],
        "brier": 0.1712,
        "logLoss": 0.5158,
-       "mae": 19.55,
+       "mae": 19.54,
        "homeWinAccuracy": 0.7454,
-       "awayWinAccuracy": 0.7405,
+       "awayWinAccuracy": 0.741,
        "homeWins": 652,
-       "awayWins": 501
+       "awayWins": 502
       },
       {
        "bucket": "6+ Spiele",
@@ -93980,19 +93990,19 @@
        "date": "2026-12-19",
        "n": 3415,
        "accuracy": 0.6873,
-       "brier": 0.1973
+       "brier": 0.1974
       },
       {
        "date": "2026-12-19",
        "n": 3416,
-       "accuracy": 0.6871,
-       "brier": 0.1974
+       "accuracy": 0.6874,
+       "brier": 0.1973
       },
       {
        "date": "2026-12-19",
        "n": 3417,
        "accuracy": 0.6872,
-       "brier": 0.1973
+       "brier": 0.1974
       },
       {
        "date": "2026-12-19",
@@ -94004,7 +94014,7 @@
        "date": "2026-12-19",
        "n": 3419,
        "accuracy": 0.6873,
-       "brier": 0.1972
+       "brier": 0.1973
       },
       {
        "date": "2026-12-19",
@@ -94016,13 +94026,13 @@
        "date": "2026-12-19",
        "n": 3421,
        "accuracy": 0.6875,
-       "brier": 0.1971
+       "brier": 0.1972
       },
       {
        "date": "2026-12-19",
        "n": 3422,
-       "accuracy": 0.6873,
-       "brier": 0.1973
+       "accuracy": 0.6876,
+       "brier": 0.1971
       },
       {
        "date": "2026-12-19",
@@ -94046,7 +94056,7 @@
        "date": "2026-12-19",
        "n": 3426,
        "accuracy": 0.6877,
-       "brier": 0.1971
+       "brier": 0.1972
       },
       {
        "date": "2026-12-19",
@@ -94069,8 +94079,8 @@
       {
        "date": "2026-12-19",
        "n": 3430,
-       "accuracy": 0.6878,
-       "brier": 0.1971
+       "accuracy": 0.688,
+       "brier": 0.197
       },
       {
        "date": "2026-12-19",
@@ -94085,7 +94095,7 @@
        "brier": 0.197
       },
       {
-       "date": "2026-12-20",
+       "date": "2026-12-19",
        "n": 3433,
        "accuracy": 0.688,
        "brier": 0.197
@@ -94093,20 +94103,20 @@
       {
        "date": "2026-12-20",
        "n": 3434,
-       "accuracy": 0.6878,
+       "accuracy": 0.6881,
        "brier": 0.197
       },
       {
        "date": "2026-12-20",
        "n": 3435,
-       "accuracy": 0.6876,
-       "brier": 0.1971
+       "accuracy": 0.6879,
+       "brier": 0.197
       },
       {
        "date": "2026-12-20",
        "n": 3436,
        "accuracy": 0.6877,
-       "brier": 0.197
+       "brier": 0.1971
       },
       {
        "date": "2026-12-20",
@@ -94117,8 +94127,8 @@
       {
        "date": "2026-12-20",
        "n": 3438,
-       "accuracy": 0.6876,
-       "brier": 0.1971
+       "accuracy": 0.6879,
+       "brier": 0.197
       },
       {
        "date": "2026-12-20",
@@ -94141,7 +94151,7 @@
       {
        "date": "2026-12-20",
        "n": 3442,
-       "accuracy": 0.6877,
+       "accuracy": 0.688,
        "brier": 0.197
       },
       {
@@ -94160,19 +94170,19 @@
        "date": "2026-12-20",
        "n": 3445,
        "accuracy": 0.688,
-       "brier": 0.197
+       "brier": 0.1969
       },
       {
        "date": "2026-12-20",
        "n": 3446,
-       "accuracy": 0.6878,
+       "accuracy": 0.688,
        "brier": 0.197
       },
       {
        "date": "2026-12-20",
        "n": 3447,
        "accuracy": 0.6878,
-       "brier": 0.1969
+       "brier": 0.197
       },
       {
        "date": "2026-12-20",
@@ -94184,7 +94194,7 @@
        "date": "2026-12-20",
        "n": 3449,
        "accuracy": 0.688,
-       "brier": 0.1968
+       "brier": 0.1969
       },
       {
        "date": "2026-12-20",
@@ -94202,7 +94212,7 @@
        "date": "2026-12-20",
        "n": 3452,
        "accuracy": 0.6883,
-       "brier": 0.1967
+       "brier": 0.1968
       },
       {
        "date": "2026-12-20",
@@ -94214,7 +94224,7 @@
        "date": "2026-12-20",
        "n": 3454,
        "accuracy": 0.6885,
-       "brier": 0.1966
+       "brier": 0.1967
       },
       {
        "date": "2026-12-20",
@@ -94237,14 +94247,14 @@
       {
        "date": "2026-12-20",
        "n": 3458,
-       "accuracy": 0.6885,
-       "brier": 0.1966
+       "accuracy": 0.6888,
+       "brier": 0.1965
       },
       {
        "date": "2026-12-20",
        "n": 3459,
-       "accuracy": 0.6883,
-       "brier": 0.1966
+       "accuracy": 0.6886,
+       "brier": 0.1965
       },
       {
        "date": "2026-12-20",
@@ -94256,7 +94266,7 @@
        "date": "2026-12-20",
        "n": 3461,
        "accuracy": 0.6885,
-       "brier": 0.1965
+       "brier": 0.1966
       },
       {
        "date": "2026-12-20",
@@ -94268,13 +94278,13 @@
        "date": "2026-12-20",
        "n": 3463,
        "accuracy": 0.6887,
-       "brier": 0.1964
+       "brier": 0.1965
       },
       {
        "date": "2026-12-20",
        "n": 3464,
-       "accuracy": 0.6885,
-       "brier": 0.1965
+       "accuracy": 0.6888,
+       "brier": 0.1964
       },
       {
        "date": "2026-12-20",
@@ -94315,32 +94325,32 @@
       {
        "date": "2026-12-20",
        "n": 3471,
+       "accuracy": 0.6891,
+       "brier": 0.1963
+      },
+      {
+       "date": "2026-12-20",
+       "n": 3472,
        "accuracy": 0.6889,
        "brier": 0.1964
       },
       {
        "date": "2026-12-20",
-       "n": 3472,
+       "n": 3473,
        "accuracy": 0.6887,
        "brier": 0.1964
       },
       {
        "date": "2026-12-20",
-       "n": 3473,
+       "n": 3474,
        "accuracy": 0.6885,
        "brier": 0.1965
       },
       {
        "date": "2026-12-20",
-       "n": 3474,
-       "accuracy": 0.6883,
-       "brier": 0.1966
-      },
-      {
-       "date": "2026-12-20",
        "n": 3475,
        "accuracy": 0.6883,
-       "brier": 0.1965
+       "brier": 0.1966
       },
       {
        "date": "2026-12-20",
@@ -94364,7 +94374,7 @@
        "date": "2026-12-20",
        "n": 3479,
        "accuracy": 0.6887,
-       "brier": 0.1964
+       "brier": 0.1965
       },
       {
        "date": "2026-12-20",
@@ -94388,13 +94398,13 @@
        "date": "2026-12-20",
        "n": 3483,
        "accuracy": 0.6891,
-       "brier": 0.1963
+       "brier": 0.1964
       },
       {
        "date": "2026-12-20",
        "n": 3484,
-       "accuracy": 0.6889,
-       "brier": 0.1964
+       "accuracy": 0.6892,
+       "brier": 0.1963
       },
       {
        "date": "2026-12-20",
@@ -94405,20 +94415,20 @@
       {
        "date": "2026-12-20",
        "n": 3486,
+       "accuracy": 0.689,
+       "brier": 0.1963
+      },
+      {
+       "date": "2026-12-20",
+       "n": 3487,
        "accuracy": 0.6888,
        "brier": 0.1964
       },
       {
        "date": "2026-12-20",
-       "n": 3487,
-       "accuracy": 0.6886,
-       "brier": 0.1965
-      },
-      {
-       "date": "2026-12-20",
        "n": 3488,
        "accuracy": 0.6886,
-       "brier": 0.1964
+       "brier": 0.1965
       },
       {
        "date": "2026-12-20",
@@ -94442,7 +94452,7 @@
        "date": "2026-12-20",
        "n": 3492,
        "accuracy": 0.689,
-       "brier": 0.1963
+       "brier": 0.1964
       },
       {
        "date": "2026-12-20",
@@ -94454,13 +94464,13 @@
        "date": "2026-12-20",
        "n": 3494,
        "accuracy": 0.6892,
-       "brier": 0.1962
+       "brier": 0.1963
       },
       {
        "date": "2026-12-20",
        "n": 3495,
-       "accuracy": 0.689,
-       "brier": 0.1963
+       "accuracy": 0.6893,
+       "brier": 0.1962
       },
       {
        "date": "2026-12-20",
@@ -94490,7 +94500,7 @@
        "date": "2026-12-20",
        "n": 3500,
        "accuracy": 0.6894,
-       "brier": 0.1961
+       "brier": 0.1962
       },
       {
        "date": "2026-12-20",
@@ -94508,19 +94518,19 @@
        "date": "2026-12-20",
        "n": 3503,
        "accuracy": 0.6897,
-       "brier": 0.196
+       "brier": 0.1961
       },
       {
        "date": "2026-12-20",
        "n": 3504,
-       "accuracy": 0.6895,
-       "brier": 0.1961
+       "accuracy": 0.6898,
+       "brier": 0.196
       },
       {
        "date": "2026-12-20",
        "n": 3505,
        "accuracy": 0.6896,
-       "brier": 0.196
+       "brier": 0.1961
       },
       {
        "date": "2026-12-20",
@@ -94531,19 +94541,25 @@
       {
        "date": "2026-12-20",
        "n": 3507,
-       "accuracy": 0.6895,
-       "brier": 0.1961
+       "accuracy": 0.6898,
+       "brier": 0.196
       },
       {
        "date": "2026-12-20",
        "n": 3508,
-       "accuracy": 0.6893,
+       "accuracy": 0.6896,
+       "brier": 0.196
+      },
+      {
+       "date": "2026-12-20",
+       "n": 3509,
+       "accuracy": 0.6894,
        "brier": 0.1962
       },
       {
        "date": "2026-12-23",
-       "n": 3509,
-       "accuracy": 0.6894,
+       "n": 3510,
+       "accuracy": 0.6895,
        "brier": 0.1962
       }
      ],
@@ -104413,6 +104429,10 @@
        -27
       ],
       [
+       -5.6,
+       -15
+      ],
+      [
        0,
        -16
       ],
@@ -108588,9 +108608,9 @@
     },
     "rating": {
      "overall": {
-      "n": 3509,
+      "n": 3510,
       "reliable": true,
-      "accuracy": 0.7122,
+      "accuracy": 0.7123,
       "accuracyCI": [
        0.697,
        0.727
@@ -108599,9 +108619,9 @@
       "logLoss": 0.543,
       "mae": 21.51,
       "homeWinAccuracy": 0.8218,
-      "awayWinAccuracy": 0.5806,
+      "awayWinAccuracy": 0.5808,
       "homeWins": 1914,
-      "awayWins": 1595
+      "awayWins": 1596
      },
      "calibration": [
       {
@@ -108616,11 +108636,11 @@
       },
       {
        "range": "60–70 %",
-       "n": 780,
+       "n": 781,
        "predicted": 0.647,
        "observed": 0.631,
        "ci": [
-        0.596,
+        0.597,
         0.664
        ]
       },
@@ -110239,20 +110259,20 @@
       },
       {
        "ligaId": 54507,
-       "n": 17,
+       "n": 18,
        "reliable": false,
-       "accuracy": 0.8824,
+       "accuracy": 0.8889,
        "accuracyCI": [
-        0.657,
-        0.967
+        0.672,
+        0.969
        ],
-       "brier": 0.1311,
-       "logLoss": 0.4134,
-       "mae": 23.14,
+       "brier": 0.1294,
+       "logLoss": 0.4115,
+       "mae": 22.32,
        "homeWinAccuracy": 1,
-       "awayWinAccuracy": 0.75,
+       "awayWinAccuracy": 0.7778,
        "homeWins": 9,
-       "awayWins": 8
+       "awayWins": 9
       },
       {
        "ligaId": 54508,
@@ -111397,20 +111417,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1458,
+       "n": 1459,
        "reliable": true,
-       "accuracy": 0.7092,
+       "accuracy": 0.7094,
        "accuracyCI": [
-        0.685,
+        0.686,
         0.732
        ],
-       "brier": 0.1863,
-       "logLoss": 0.5494,
-       "mae": 16.51,
+       "brier": 0.1862,
+       "logLoss": 0.5493,
+       "mae": 16.5,
        "homeWinAccuracy": 0.8223,
-       "awayWinAccuracy": 0.5654,
+       "awayWinAccuracy": 0.5661,
        "homeWins": 816,
-       "awayWins": 642
+       "awayWins": 643
       },
       {
        "ageGroup": "U18",
@@ -111501,20 +111521,20 @@
       },
       {
        "bucket": "3–5 Spiele",
-       "n": 1153,
+       "n": 1154,
        "reliable": true,
-       "accuracy": 0.7589,
+       "accuracy": 0.7591,
        "accuracyCI": [
-        0.733,
+        0.734,
         0.783
        ],
-       "brier": 0.1581,
+       "brier": 0.158,
        "logLoss": 0.4803,
        "mae": 19.1,
        "homeWinAccuracy": 0.7868,
-       "awayWinAccuracy": 0.7226,
+       "awayWinAccuracy": 0.7231,
        "homeWins": 652,
-       "awayWins": 501
+       "awayWins": 502
       },
       {
        "bucket": "6+ Spiele",
@@ -132023,19 +132043,19 @@
        "date": "2026-12-19",
        "n": 3415,
        "accuracy": 0.711,
-       "brier": 0.1854
+       "brier": 0.1853
       },
       {
        "date": "2026-12-19",
        "n": 3416,
-       "accuracy": 0.7108,
-       "brier": 0.1854
+       "accuracy": 0.7111,
+       "brier": 0.1853
       },
       {
        "date": "2026-12-19",
        "n": 3417,
        "accuracy": 0.7109,
-       "brier": 0.1853
+       "brier": 0.1854
       },
       {
        "date": "2026-12-19",
@@ -132064,14 +132084,14 @@
       {
        "date": "2026-12-19",
        "n": 3422,
-       "accuracy": 0.711,
-       "brier": 0.1853
+       "accuracy": 0.7113,
+       "brier": 0.1851
       },
       {
        "date": "2026-12-19",
        "n": 3423,
-       "accuracy": 0.7108,
-       "brier": 0.1854
+       "accuracy": 0.7111,
+       "brier": 0.1853
       },
       {
        "date": "2026-12-19",
@@ -132083,7 +132103,7 @@
        "date": "2026-12-19",
        "n": 3425,
        "accuracy": 0.7109,
-       "brier": 0.1853
+       "brier": 0.1854
       },
       {
        "date": "2026-12-19",
@@ -132106,14 +132126,14 @@
       {
        "date": "2026-12-19",
        "n": 3429,
-       "accuracy": 0.711,
-       "brier": 0.1853
+       "accuracy": 0.7113,
+       "brier": 0.1852
       },
       {
        "date": "2026-12-19",
        "n": 3430,
-       "accuracy": 0.7108,
-       "brier": 0.1853
+       "accuracy": 0.7111,
+       "brier": 0.1852
       },
       {
        "date": "2026-12-19",
@@ -132128,7 +132148,7 @@
        "brier": 0.1852
       },
       {
-       "date": "2026-12-20",
+       "date": "2026-12-19",
        "n": 3433,
        "accuracy": 0.711,
        "brier": 0.1852
@@ -132136,7 +132156,7 @@
       {
        "date": "2026-12-20",
        "n": 3434,
-       "accuracy": 0.7108,
+       "accuracy": 0.7111,
        "brier": 0.1852
       },
       {
@@ -132149,7 +132169,7 @@
        "date": "2026-12-20",
        "n": 3436,
        "accuracy": 0.711,
-       "brier": 0.1851
+       "brier": 0.1852
       },
       {
        "date": "2026-12-20",
@@ -132160,7 +132180,7 @@
       {
        "date": "2026-12-20",
        "n": 3438,
-       "accuracy": 0.7109,
+       "accuracy": 0.7112,
        "brier": 0.1851
       },
       {
@@ -132208,7 +132228,7 @@
       {
        "date": "2026-12-20",
        "n": 3446,
-       "accuracy": 0.7113,
+       "accuracy": 0.7115,
        "brier": 0.1849
       },
       {
@@ -132221,7 +132241,7 @@
        "date": "2026-12-20",
        "n": 3448,
        "accuracy": 0.7114,
-       "brier": 0.1848
+       "brier": 0.1849
       },
       {
        "date": "2026-12-20",
@@ -132233,13 +132253,13 @@
        "date": "2026-12-20",
        "n": 3450,
        "accuracy": 0.7116,
-       "brier": 0.1847
+       "brier": 0.1848
       },
       {
        "date": "2026-12-20",
        "n": 3451,
-       "accuracy": 0.7114,
-       "brier": 0.1848
+       "accuracy": 0.7117,
+       "brier": 0.1847
       },
       {
        "date": "2026-12-20",
@@ -132257,7 +132277,7 @@
        "date": "2026-12-20",
        "n": 3454,
        "accuracy": 0.7116,
-       "brier": 0.1846
+       "brier": 0.1847
       },
       {
        "date": "2026-12-20",
@@ -132269,7 +132289,7 @@
        "date": "2026-12-20",
        "n": 3456,
        "accuracy": 0.7118,
-       "brier": 0.1845
+       "brier": 0.1846
       },
       {
        "date": "2026-12-20",
@@ -132280,7 +132300,7 @@
       {
        "date": "2026-12-20",
        "n": 3458,
-       "accuracy": 0.7117,
+       "accuracy": 0.712,
        "brier": 0.1845
       },
       {
@@ -132299,7 +132319,7 @@
        "date": "2026-12-20",
        "n": 3461,
        "accuracy": 0.7119,
-       "brier": 0.1844
+       "brier": 0.1845
       },
       {
        "date": "2026-12-20",
@@ -132316,14 +132336,14 @@
       {
        "date": "2026-12-20",
        "n": 3464,
-       "accuracy": 0.7119,
-       "brier": 0.1845
+       "accuracy": 0.7122,
+       "brier": 0.1843
       },
       {
        "date": "2026-12-20",
        "n": 3465,
        "accuracy": 0.712,
-       "brier": 0.1844
+       "brier": 0.1845
       },
       {
        "date": "2026-12-20",
@@ -132347,7 +132367,7 @@
        "date": "2026-12-20",
        "n": 3469,
        "accuracy": 0.7123,
-       "brier": 0.1842
+       "brier": 0.1843
       },
       {
        "date": "2026-12-20",
@@ -132358,26 +132378,26 @@
       {
        "date": "2026-12-20",
        "n": 3471,
-       "accuracy": 0.7122,
-       "brier": 0.1843
+       "accuracy": 0.7125,
+       "brier": 0.1842
       },
       {
        "date": "2026-12-20",
        "n": 3472,
-       "accuracy": 0.712,
-       "brier": 0.1844
+       "accuracy": 0.7123,
+       "brier": 0.1843
       },
       {
        "date": "2026-12-20",
        "n": 3473,
        "accuracy": 0.7121,
-       "brier": 0.1844
+       "brier": 0.1843
       },
       {
        "date": "2026-12-20",
        "n": 3474,
-       "accuracy": 0.7119,
-       "brier": 0.1845
+       "accuracy": 0.7121,
+       "brier": 0.1843
       },
       {
        "date": "2026-12-20",
@@ -132436,26 +132456,26 @@
       {
        "date": "2026-12-20",
        "n": 3484,
-       "accuracy": 0.7124,
-       "brier": 0.1842
+       "accuracy": 0.7127,
+       "brier": 0.1841
       },
       {
        "date": "2026-12-20",
        "n": 3485,
        "accuracy": 0.7125,
-       "brier": 0.1842
+       "brier": 0.1841
       },
       {
        "date": "2026-12-20",
        "n": 3486,
-       "accuracy": 0.7123,
-       "brier": 0.1842
+       "accuracy": 0.7126,
+       "brier": 0.1841
       },
       {
        "date": "2026-12-20",
        "n": 3487,
-       "accuracy": 0.7121,
-       "brier": 0.1843
+       "accuracy": 0.7124,
+       "brier": 0.1842
       },
       {
        "date": "2026-12-20",
@@ -132467,13 +132487,13 @@
        "date": "2026-12-20",
        "n": 3489,
        "accuracy": 0.7122,
-       "brier": 0.1842
+       "brier": 0.1843
       },
       {
        "date": "2026-12-20",
        "n": 3490,
-       "accuracy": 0.712,
-       "brier": 0.1843
+       "accuracy": 0.7123,
+       "brier": 0.1842
       },
       {
        "date": "2026-12-20",
@@ -132497,13 +132517,13 @@
        "date": "2026-12-20",
        "n": 3494,
        "accuracy": 0.7124,
-       "brier": 0.1841
+       "brier": 0.1842
       },
       {
        "date": "2026-12-20",
        "n": 3495,
-       "accuracy": 0.7122,
-       "brier": 0.1843
+       "accuracy": 0.7124,
+       "brier": 0.1841
       },
       {
        "date": "2026-12-20",
@@ -132521,7 +132541,7 @@
        "date": "2026-12-20",
        "n": 3498,
        "accuracy": 0.7124,
-       "brier": 0.1843
+       "brier": 0.1842
       },
       {
        "date": "2026-12-20",
@@ -132533,7 +132553,7 @@
        "date": "2026-12-20",
        "n": 3500,
        "accuracy": 0.7126,
-       "brier": 0.1841
+       "brier": 0.1842
       },
       {
        "date": "2026-12-20",
@@ -132551,13 +132571,13 @@
        "date": "2026-12-20",
        "n": 3503,
        "accuracy": 0.7128,
-       "brier": 0.184
+       "brier": 0.1841
       },
       {
        "date": "2026-12-20",
        "n": 3504,
-       "accuracy": 0.7126,
-       "brier": 0.1841
+       "accuracy": 0.7129,
+       "brier": 0.184
       },
       {
        "date": "2026-12-20",
@@ -132568,25 +132588,31 @@
       {
        "date": "2026-12-20",
        "n": 3506,
-       "accuracy": 0.7125,
+       "accuracy": 0.7128,
        "brier": 0.184
       },
       {
        "date": "2026-12-20",
        "n": 3507,
-       "accuracy": 0.7123,
-       "brier": 0.1841
+       "accuracy": 0.7126,
+       "brier": 0.184
       },
       {
        "date": "2026-12-20",
        "n": 3508,
-       "accuracy": 0.7121,
+       "accuracy": 0.7124,
+       "brier": 0.1841
+      },
+      {
+       "date": "2026-12-20",
+       "n": 3509,
+       "accuracy": 0.7122,
        "brier": 0.1843
       },
       {
        "date": "2026-12-23",
-       "n": 3509,
-       "accuracy": 0.7122,
+       "n": 3510,
+       "accuracy": 0.7123,
        "brier": 0.1843
       }
      ],
@@ -142456,6 +142482,10 @@
        -27
       ],
       [
+       -6.6,
+       -15
+      ],
+      [
        3,
        -16
       ],
@@ -146631,20 +146661,20 @@
     },
     "ml": {
      "overall": {
-      "n": 3141,
+      "n": 3142,
       "reliable": true,
-      "accuracy": 0.7233,
+      "accuracy": 0.7234,
       "accuracyCI": [
-       0.707,
+       0.708,
        0.739
       ],
       "brier": 0.1789,
-      "logLoss": 0.5313,
+      "logLoss": 0.5312,
       "mae": 20.77,
       "homeWinAccuracy": 0.768,
-      "awayWinAccuracy": 0.6702,
+      "awayWinAccuracy": 0.6704,
       "homeWins": 1707,
-      "awayWins": 1434
+      "awayWins": 1435
      },
      "calibration": [
       {
@@ -146669,12 +146699,12 @@
       },
       {
        "range": "70–80 %",
-       "n": 587,
+       "n": 588,
        "predicted": 0.748,
        "observed": 0.743,
        "ci": [
         0.706,
-        0.776
+        0.777
        ]
       },
       {
@@ -147610,7 +147640,7 @@
         0.854
        ],
        "brier": 0.1708,
-       "logLoss": 0.5295,
+       "logLoss": 0.5294,
        "mae": 15.17,
        "homeWinAccuracy": 0.8,
        "awayWinAccuracy": 0.7083,
@@ -147959,20 +147989,20 @@
       },
       {
        "ligaId": 54507,
-       "n": 17,
+       "n": 18,
        "reliable": false,
-       "accuracy": 0.8824,
+       "accuracy": 0.8889,
        "accuracyCI": [
-        0.657,
-        0.967
+        0.672,
+        0.969
        ],
-       "brier": 0.1135,
-       "logLoss": 0.38,
-       "mae": 22.56,
+       "brier": 0.1117,
+       "logLoss": 0.3775,
+       "mae": 21.73,
        "homeWinAccuracy": 1,
-       "awayWinAccuracy": 0.75,
+       "awayWinAccuracy": 0.7778,
        "homeWins": 9,
-       "awayWins": 8
+       "awayWins": 9
       },
       {
        "ligaId": 56160,
@@ -149440,20 +149470,20 @@
      "byAgeGroup": [
       {
        "ageGroup": "Senioren",
-       "n": 1313,
+       "n": 1314,
        "reliable": true,
-       "accuracy": 0.7167,
+       "accuracy": 0.7169,
        "accuracyCI": [
         0.692,
-        0.74
+        0.741
        ],
-       "brier": 0.1833,
-       "logLoss": 0.5428,
-       "mae": 16.06,
+       "brier": 0.1832,
+       "logLoss": 0.5427,
+       "mae": 16.05,
        "homeWinAccuracy": 0.7609,
-       "awayWinAccuracy": 0.6609,
+       "awayWinAccuracy": 0.6615,
        "homeWins": 732,
-       "awayWins": 581
+       "awayWins": 582
       },
       {
        "ageGroup": "U14",
@@ -149544,20 +149574,20 @@
       },
       {
        "bucket": "3–5 Spiele",
-       "n": 1153,
+       "n": 1154,
        "reliable": true,
-       "accuracy": 0.7667,
+       "accuracy": 0.7669,
        "accuracyCI": [
-        0.741,
+        0.742,
         0.79
        ],
-       "brier": 0.1594,
-       "logLoss": 0.4835,
-       "mae": 18.62,
+       "brier": 0.1593,
+       "logLoss": 0.4834,
+       "mae": 18.61,
        "homeWinAccuracy": 0.7837,
-       "awayWinAccuracy": 0.7445,
+       "awayWinAccuracy": 0.745,
        "homeWins": 652,
-       "awayWins": 501
+       "awayWins": 502
       },
       {
        "bucket": "6+ Spiele",
@@ -149568,8 +149598,8 @@
         0.73,
         0.809
        ],
-       "brier": 0.1542,
-       "logLoss": 0.4753,
+       "brier": 0.1541,
+       "logLoss": 0.4752,
        "mae": 16.14,
        "homeWinAccuracy": 0.8312,
        "awayWinAccuracy": 0.6995,
@@ -167858,13 +167888,13 @@
        "date": "2026-12-19",
        "n": 3047,
        "accuracy": 0.721,
-       "brier": 0.1799
+       "brier": 0.18
       },
       {
        "date": "2026-12-19",
        "n": 3048,
        "accuracy": 0.7211,
-       "brier": 0.18
+       "brier": 0.1799
       },
       {
        "date": "2026-12-19",
@@ -167882,7 +167912,7 @@
        "date": "2026-12-19",
        "n": 3051,
        "accuracy": 0.7214,
-       "brier": 0.1798
+       "brier": 0.1799
       },
       {
        "date": "2026-12-19",
@@ -167894,19 +167924,19 @@
        "date": "2026-12-19",
        "n": 3053,
        "accuracy": 0.7216,
-       "brier": 0.1797
-      },
-      {
-       "date": "2026-12-19",
-       "n": 3054,
-       "accuracy": 0.7213,
        "brier": 0.1798
       },
       {
        "date": "2026-12-19",
+       "n": 3054,
+       "accuracy": 0.7217,
+       "brier": 0.1797
+      },
+      {
+       "date": "2026-12-19",
        "n": 3055,
-       "accuracy": 0.7211,
-       "brier": 0.1799
+       "accuracy": 0.7214,
+       "brier": 0.1798
       },
       {
        "date": "2026-12-19",
@@ -167948,13 +167978,13 @@
        "date": "2026-12-19",
        "n": 3062,
        "accuracy": 0.7218,
-       "brier": 0.1798
+       "brier": 0.1797
       },
       {
        "date": "2026-12-19",
        "n": 3063,
        "accuracy": 0.7218,
-       "brier": 0.1798
+       "brier": 0.1797
       },
       {
        "date": "2026-12-19",
@@ -167963,7 +167993,7 @@
        "brier": 0.1797
       },
       {
-       "date": "2026-12-20",
+       "date": "2026-12-19",
        "n": 3065,
        "accuracy": 0.722,
        "brier": 0.1797
@@ -167971,8 +168001,8 @@
       {
        "date": "2026-12-20",
        "n": 3066,
-       "accuracy": 0.7218,
-       "brier": 0.1797
+       "accuracy": 0.7221,
+       "brier": 0.1796
       },
       {
        "date": "2026-12-20",
@@ -167995,8 +168025,8 @@
       {
        "date": "2026-12-20",
        "n": 3070,
-       "accuracy": 0.7218,
-       "brier": 0.1797
+       "accuracy": 0.7221,
+       "brier": 0.1796
       },
       {
        "date": "2026-12-20",
@@ -168020,7 +168050,7 @@
        "date": "2026-12-20",
        "n": 3074,
        "accuracy": 0.7222,
-       "brier": 0.1796
+       "brier": 0.1795
       },
       {
        "date": "2026-12-20",
@@ -168044,7 +168074,7 @@
        "date": "2026-12-20",
        "n": 3078,
        "accuracy": 0.7225,
-       "brier": 0.1795
+       "brier": 0.1794
       },
       {
        "date": "2026-12-20",
@@ -168056,7 +168086,7 @@
        "date": "2026-12-20",
        "n": 3080,
        "accuracy": 0.7227,
-       "brier": 0.1793
+       "brier": 0.1794
       },
       {
        "date": "2026-12-20",
@@ -168067,8 +168097,8 @@
       {
        "date": "2026-12-20",
        "n": 3082,
-       "accuracy": 0.7226,
-       "brier": 0.1794
+       "accuracy": 0.7229,
+       "brier": 0.1793
       },
       {
        "date": "2026-12-20",
@@ -168080,7 +168110,7 @@
        "date": "2026-12-20",
        "n": 3084,
        "accuracy": 0.7228,
-       "brier": 0.1792
+       "brier": 0.1793
       },
       {
        "date": "2026-12-20",
@@ -168098,7 +168128,7 @@
        "date": "2026-12-20",
        "n": 3087,
        "accuracy": 0.723,
-       "brier": 0.1791
+       "brier": 0.1792
       },
       {
        "date": "2026-12-20",
@@ -168109,8 +168139,8 @@
       {
        "date": "2026-12-20",
        "n": 3089,
-       "accuracy": 0.7229,
-       "brier": 0.1791
+       "accuracy": 0.7232,
+       "brier": 0.179
       },
       {
        "date": "2026-12-20",
@@ -168122,7 +168152,7 @@
        "date": "2026-12-20",
        "n": 3091,
        "accuracy": 0.7231,
-       "brier": 0.1791
+       "brier": 0.179
       },
       {
        "date": "2026-12-20",
@@ -168139,8 +168169,8 @@
       {
        "date": "2026-12-20",
        "n": 3094,
-       "accuracy": 0.723,
-       "brier": 0.1791
+       "accuracy": 0.7233,
+       "brier": 0.179
       },
       {
        "date": "2026-12-20",
@@ -168158,7 +168188,7 @@
        "date": "2026-12-20",
        "n": 3097,
        "accuracy": 0.7233,
-       "brier": 0.1789
+       "brier": 0.179
       },
       {
        "date": "2026-12-20",
@@ -168170,7 +168200,7 @@
        "date": "2026-12-20",
        "n": 3099,
        "accuracy": 0.7235,
-       "brier": 0.1788
+       "brier": 0.1789
       },
       {
        "date": "2026-12-20",
@@ -168193,38 +168223,38 @@
       {
        "date": "2026-12-20",
        "n": 3103,
-       "accuracy": 0.7235,
-       "brier": 0.1788
+       "accuracy": 0.7238,
+       "brier": 0.1787
       },
       {
        "date": "2026-12-20",
        "n": 3104,
-       "accuracy": 0.7233,
-       "brier": 0.1789
+       "accuracy": 0.7236,
+       "brier": 0.1788
       },
       {
        "date": "2026-12-20",
        "n": 3105,
        "accuracy": 0.7233,
-       "brier": 0.1789
+       "brier": 0.1788
       },
       {
        "date": "2026-12-20",
        "n": 3106,
-       "accuracy": 0.7231,
-       "brier": 0.179
+       "accuracy": 0.7234,
+       "brier": 0.1788
       },
       {
        "date": "2026-12-20",
        "n": 3107,
        "accuracy": 0.7232,
-       "brier": 0.1789
+       "brier": 0.179
       },
       {
        "date": "2026-12-20",
        "n": 3108,
-       "accuracy": 0.723,
-       "brier": 0.179
+       "accuracy": 0.7233,
+       "brier": 0.1789
       },
       {
        "date": "2026-12-20",
@@ -168236,7 +168266,7 @@
        "date": "2026-12-20",
        "n": 3110,
        "accuracy": 0.7232,
-       "brier": 0.1788
+       "brier": 0.1789
       },
       {
        "date": "2026-12-20",
@@ -168271,14 +168301,14 @@
       {
        "date": "2026-12-20",
        "n": 3116,
-       "accuracy": 0.7234,
-       "brier": 0.1788
+       "accuracy": 0.7237,
+       "brier": 0.1786
       },
       {
        "date": "2026-12-20",
        "n": 3117,
-       "accuracy": 0.7231,
-       "brier": 0.1789
+       "accuracy": 0.7235,
+       "brier": 0.1787
       },
       {
        "date": "2026-12-20",
@@ -168295,8 +168325,8 @@
       {
        "date": "2026-12-20",
        "n": 3120,
-       "accuracy": 0.7231,
-       "brier": 0.1789
+       "accuracy": 0.7234,
+       "brier": 0.1788
       },
       {
        "date": "2026-12-20",
@@ -168307,8 +168337,8 @@
       {
        "date": "2026-12-20",
        "n": 3122,
-       "accuracy": 0.7229,
-       "brier": 0.1789
+       "accuracy": 0.7233,
+       "brier": 0.1788
       },
       {
        "date": "2026-12-20",
@@ -168367,8 +168397,8 @@
       {
        "date": "2026-12-20",
        "n": 3132,
-       "accuracy": 0.7235,
-       "brier": 0.1787
+       "accuracy": 0.7238,
+       "brier": 0.1785
       },
       {
        "date": "2026-12-20",
@@ -168380,7 +168410,7 @@
        "date": "2026-12-20",
        "n": 3134,
        "accuracy": 0.7237,
-       "brier": 0.1787
+       "brier": 0.1786
       },
       {
        "date": "2026-12-20",
@@ -168391,8 +168421,8 @@
       {
        "date": "2026-12-20",
        "n": 3136,
-       "accuracy": 0.7235,
-       "brier": 0.1787
+       "accuracy": 0.7239,
+       "brier": 0.1786
       },
       {
        "date": "2026-12-20",
@@ -168409,19 +168439,25 @@
       {
        "date": "2026-12-20",
        "n": 3139,
-       "accuracy": 0.7235,
-       "brier": 0.1787
+       "accuracy": 0.7238,
+       "brier": 0.1786
       },
       {
        "date": "2026-12-20",
        "n": 3140,
-       "accuracy": 0.7232,
-       "brier": 0.1789
+       "accuracy": 0.7236,
+       "brier": 0.1786
+      },
+      {
+       "date": "2026-12-20",
+       "n": 3141,
+       "accuracy": 0.7233,
+       "brier": 0.1788
       },
       {
        "date": "2026-12-23",
-       "n": 3141,
-       "accuracy": 0.7233,
+       "n": 3142,
+       "accuracy": 0.7234,
        "brier": 0.1789
       }
      ],
@@ -180607,6 +180643,10 @@
        -15
       ],
       [
+       -7.4,
+       -15
+      ],
+      [
        -5.5,
        -21
       ],
@@ -180987,7 +181027,7 @@
        16
       ],
       [
-       -3.4,
+       -3.3,
        -22
       ]
      ]
@@ -180995,94 +181035,94 @@
    },
    "vsBaseline": {
     "elo": {
-     "n": 3509,
+     "n": 3510,
      "diff": -0.0062,
      "ci": [
-      -0.0091,
-      -0.0036
+      -0.009,
+      -0.0035
      ]
     },
     "rating": {
-     "n": 3509,
-     "diff": -0.0181,
+     "n": 3510,
+     "diff": -0.0182,
      "ci": [
-      -0.0221,
-      -0.0143
+      -0.0223,
+      -0.0145
      ]
     },
     "ml": {
-     "n": 3141,
+     "n": 3142,
      "diff": -0.0182,
      "ci": [
-      -0.0225,
-      -0.0134
+      -0.0223,
+      -0.0137
      ]
     }
    },
    "sameGamesAsMl": {
     "baseline": {
-     "n": 3141,
+     "n": 3142,
      "reliable": true,
-     "accuracy": 0.6893,
+     "accuracy": 0.6894,
      "accuracyCI": [
       0.673,
       0.705
      ],
      "brier": 0.1971,
-     "logLoss": 0.5758,
+     "logLoss": 0.5757,
      "mae": 22.82,
      "homeWinAccuracy": 0.754,
-     "awayWinAccuracy": 0.6123,
+     "awayWinAccuracy": 0.6125,
      "homeWins": 1707,
-     "awayWins": 1434
+     "awayWins": 1435
     },
     "elo": {
-     "n": 3141,
+     "n": 3142,
      "reliable": true,
-     "accuracy": 0.7074,
+     "accuracy": 0.7075,
      "accuracyCI": [
       0.691,
       0.723
      ],
      "brier": 0.1898,
      "logLoss": 0.559,
-     "mae": 21.54,
+     "mae": 21.53,
      "homeWinAccuracy": 0.7827,
-     "awayWinAccuracy": 0.6179,
+     "awayWinAccuracy": 0.6181,
      "homeWins": 1707,
-     "awayWins": 1434
+     "awayWins": 1435
     },
     "rating": {
-     "n": 3141,
+     "n": 3142,
      "reliable": true,
-     "accuracy": 0.7284,
+     "accuracy": 0.7285,
      "accuracyCI": [
       0.713,
       0.744
      ],
-     "brier": 0.1771,
+     "brier": 0.177,
      "logLoss": 0.5263,
      "mae": 21.01,
      "homeWinAccuracy": 0.8102,
-     "awayWinAccuracy": 0.6311,
+     "awayWinAccuracy": 0.6314,
      "homeWins": 1707,
-     "awayWins": 1434
+     "awayWins": 1435
     },
     "ml": {
-     "n": 3141,
+     "n": 3142,
      "reliable": true,
-     "accuracy": 0.7233,
+     "accuracy": 0.7234,
      "accuracyCI": [
-      0.707,
+      0.708,
       0.739
      ],
      "brier": 0.1789,
-     "logLoss": 0.5313,
+     "logLoss": 0.5312,
      "mae": 20.77,
      "homeWinAccuracy": 0.768,
-     "awayWinAccuracy": 0.6702,
+     "awayWinAccuracy": 0.6704,
      "homeWins": 1707,
-     "awayWins": 1434
+     "awayWins": 1435
     }
    }
   }
@@ -185845,8 +185885,8 @@
      "guest": 67
     },
     "ml": {
-     "p": 0.49236841515783036,
-     "margin": -3.3979511829014895,
+     "p": 0.489029133646785,
+     "margin": -3.3250595946518016,
      "home": 64,
      "guest": 67
     }
