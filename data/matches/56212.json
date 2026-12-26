@@ -55,7 +55,7 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 310848,
@@ -63,11 +63,11 @@
     "clubId": 642,
     "forfeit": false
    },
-   "homeScore": 18,
-   "guestScore": 63,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -117,13 +117,13 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -145,13 +145,13 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -285,13 +285,13 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -341,13 +341,13 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "guest",
    "competitionType": "regular"
   },
   {
@@ -391,7 +391,7 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 319861,
@@ -399,11 +399,11 @@
     "clubId": 581,
     "forfeit": false
    },
-   "homeScore": 58,
-   "guestScore": 48,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -419,7 +419,7 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 317827,
@@ -427,11 +427,11 @@
     "clubId": 5020,
     "forfeit": false
    },
-   "homeScore": 27,
-   "guestScore": 52,
+   "homeScore": null,
+   "guestScore": null,
    "confirmed": true,
-   "status": "final",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   },
   {
@@ -559,7 +559,7 @@
     "id": 323220,
     "name": "Sportklub Heuchling 1920 (aK)",
     "clubId": 5154,
-    "forfeit": false
+    "forfeit": true
    },
    "guest": {
     "id": 313775,
@@ -570,8 +570,8 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "missing_result",
-   "forfeitBy": null,
+   "status": "forfeit",
+   "forfeitBy": "home",
    "competitionType": "regular"
   }
  ]
