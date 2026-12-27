@@ -771,34 +771,6 @@
    "competitionType": "regular"
   },
   {
-   "matchId": 2927582,
-   "ligaId": 54792,
-   "seasonId": 2026,
-   "matchDay": 10,
-   "kickoffDate": "2027-02-06",
-   "kickoffTime": "19:00",
-   "timeTbd": false,
-   "kickoffUtc": "2027-02-06T18:00:00.000Z",
-   "home": {
-    "id": 183954,
-    "name": "DJK Neustadt a. d. Waldnaab 3",
-    "clubId": 398,
-    "forfeit": false
-   },
-   "guest": {
-    "id": 159014,
-    "name": "SPVGG Bruck",
-    "clubId": 1060,
-    "forfeit": false
-   },
-   "homeScore": null,
-   "guestScore": null,
-   "confirmed": false,
-   "status": "scheduled",
-   "forfeitBy": null,
-   "competitionType": "regular"
-  },
-  {
    "matchId": 2927583,
    "ligaId": 54792,
    "seasonId": 2026,
@@ -1187,6 +1159,34 @@
    "guestScore": 48,
    "confirmed": false,
    "status": "final",
+   "forfeitBy": null,
+   "competitionType": "regular"
+  },
+  {
+   "matchId": 3002425,
+   "ligaId": 54792,
+   "seasonId": 2026,
+   "matchDay": 10,
+   "kickoffDate": "2027-02-14",
+   "kickoffTime": "17:30",
+   "timeTbd": false,
+   "kickoffUtc": "2027-02-14T16:30:00.000Z",
+   "home": {
+    "id": 159014,
+    "name": "SPVGG Bruck",
+    "clubId": 1060,
+    "forfeit": false
+   },
+   "guest": {
+    "id": 183954,
+    "name": "DJK Neustadt a. d. Waldnaab 3",
+    "clubId": 398,
+    "forfeit": false
+   },
+   "homeScore": null,
+   "guestScore": null,
+   "confirmed": false,
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   }
