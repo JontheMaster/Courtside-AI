@@ -177,7 +177,7 @@
    },
    "homeScore": 90,
    "guestScore": 93,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -205,7 +205,7 @@
    },
    "homeScore": 48,
    "guestScore": 77,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -259,10 +259,10 @@
     "clubId": 1627,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
-   "confirmed": false,
-   "status": "missing_result",
+   "homeScore": 0,
+   "guestScore": 20,
+   "confirmed": true,
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -317,7 +317,7 @@
    },
    "homeScore": 89,
    "guestScore": 57,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -345,7 +345,7 @@
    },
    "homeScore": 37,
    "guestScore": 110,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -373,7 +373,7 @@
    },
    "homeScore": null,
    "guestScore": null,
-   "confirmed": false,
+   "confirmed": true,
    "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -429,7 +429,7 @@
    },
    "homeScore": 78,
    "guestScore": 89,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -457,7 +457,7 @@
    },
    "homeScore": 89,
    "guestScore": 79,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -485,7 +485,7 @@
    },
    "homeScore": 47,
    "guestScore": 116,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -569,7 +569,7 @@
    },
    "homeScore": null,
    "guestScore": null,
-   "confirmed": false,
+   "confirmed": true,
    "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -793,7 +793,7 @@
    },
    "homeScore": 40,
    "guestScore": 115,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -819,10 +819,10 @@
     "clubId": 1476,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
-   "confirmed": false,
-   "status": "missing_result",
+   "homeScore": 0,
+   "guestScore": 20,
+   "confirmed": true,
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -849,7 +849,7 @@
    },
    "homeScore": null,
    "guestScore": null,
-   "confirmed": false,
+   "confirmed": true,
    "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -877,7 +877,7 @@
    },
    "homeScore": 52,
    "guestScore": 65,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -905,7 +905,7 @@
    },
    "homeScore": 108,
    "guestScore": 104,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1017,7 +1017,7 @@
    },
    "homeScore": null,
    "guestScore": null,
-   "confirmed": false,
+   "confirmed": true,
    "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1045,7 +1045,7 @@
    },
    "homeScore": 93,
    "guestScore": 59,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1101,7 +1101,7 @@
    },
    "homeScore": 68,
    "guestScore": 112,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1157,7 +1157,7 @@
    },
    "homeScore": 82,
    "guestScore": 58,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1185,7 +1185,7 @@
    },
    "homeScore": 100,
    "guestScore": 72,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1241,7 +1241,7 @@
    },
    "homeScore": 84,
    "guestScore": 80,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1269,7 +1269,7 @@
    },
    "homeScore": 82,
    "guestScore": 57,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1297,7 +1297,7 @@
    },
    "homeScore": 81,
    "guestScore": 96,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1325,7 +1325,7 @@
    },
    "homeScore": 67,
    "guestScore": 86,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1437,7 +1437,7 @@
    },
    "homeScore": 89,
    "guestScore": 81,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1465,7 +1465,7 @@
    },
    "homeScore": 73,
    "guestScore": 83,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1521,7 +1521,7 @@
    },
    "homeScore": 92,
    "guestScore": 85,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1549,7 +1549,7 @@
    },
    "homeScore": 81,
    "guestScore": 82,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1605,7 +1605,7 @@
    },
    "homeScore": 85,
    "guestScore": 61,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1631,10 +1631,10 @@
     "clubId": 718,
     "forfeit": false
    },
-   "homeScore": null,
-   "guestScore": null,
-   "confirmed": false,
-   "status": "missing_result",
+   "homeScore": 0,
+   "guestScore": 20,
+   "confirmed": true,
+   "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -1661,7 +1661,7 @@
    },
    "homeScore": 77,
    "guestScore": 117,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1689,7 +1689,7 @@
    },
    "homeScore": 45,
    "guestScore": 100,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1717,7 +1717,7 @@
    },
    "homeScore": 72,
    "guestScore": 51,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1801,7 +1801,7 @@
    },
    "homeScore": null,
    "guestScore": null,
-   "confirmed": false,
+   "confirmed": true,
    "status": "cancelled",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1829,7 +1829,7 @@
    },
    "homeScore": 76,
    "guestScore": 52,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1969,7 +1969,7 @@
    },
    "homeScore": 82,
    "guestScore": 55,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -1997,7 +1997,7 @@
    },
    "homeScore": 83,
    "guestScore": 57,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
