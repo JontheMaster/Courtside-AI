@@ -19,10 +19,10 @@
    "ligaId": 56460,
    "seasonId": 2026,
    "matchDay": 1,
-   "kickoffDate": "2026-12-12",
-   "kickoffTime": "12:30",
+   "kickoffDate": "2027-02-20",
+   "kickoffTime": "17:00",
    "timeTbd": false,
-   "kickoffUtc": "2026-12-12T11:30:00.000Z",
+   "kickoffUtc": "2027-02-20T16:00:00.000Z",
    "home": {
     "id": 167005,
     "name": "DJK Neustadt a. d. Waldnaab",
@@ -38,7 +38,7 @@
    "homeScore": null,
    "guestScore": null,
    "confirmed": false,
-   "status": "missing_result",
+   "status": "scheduled",
    "forfeitBy": null,
    "competitionType": "regular"
   },
@@ -485,7 +485,7 @@
    },
    "homeScore": 44,
    "guestScore": 61,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
@@ -513,7 +513,7 @@
    },
    "homeScore": 95,
    "guestScore": 29,
-   "confirmed": false,
+   "confirmed": true,
    "status": "final",
    "forfeitBy": null,
    "competitionType": "regular"
